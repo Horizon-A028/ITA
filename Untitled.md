@@ -137,6 +137,19 @@ Gràcies per la teva atenció.
 Un salut,  
 Marc
 
+---
+
+Bon dia, Pau,
+
+Et torno a escriure perquè potser la meva resposta anterior s'ha perdut o encara no has tingut temps de contestar-me.
+
+Em preocupa que el temps se'ns tiri al damunt, tret que tinguis disponibilitat per acabar de concretar el projecte durant el gener.
+
+En qualsevol cas, t'agrairia que poguessis reservar una estona al calendari per tractar el meu cas. També ens aniria bé establir un mitjà de comunicació menys desbordat.
+
+Cordialment,
+Marc Ponce
+
 
 
 

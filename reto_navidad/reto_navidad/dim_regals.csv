@@ -1,0 +1,156 @@
+﻿id_regal,nom_regal,categoria,subcategoria,edat_min,edat_max,preu_eur,popularitat
+1,Peluix de capibara amb barretina,Joguines,Peluixos,3,16,24.95,Alta
+2,Peluix d'alpaca amb bufanda,Joguines,Peluixos,3,14,21.90,Mitjana
+3,Peluix de llúdriga que abraça,Joguines,Peluixos,3,14,19.95,Mitjana
+4,Peluix de drac de Sant Jordi,Joguines,Peluixos,3,12,18.50,Mitjana
+5,Peluix de gat mandrós,Joguines,Peluixos,3,14,15.90,Mitjana
+6,Osset de peluix,Joguines,Peluixos,3,9,16.95,Mitjana
+7,Peces de construcció creatives,Joguines,Construcció,4,14,29.95,Alta
+8,Set de construcció de castellers,Joguines,Construcció,6,15,34.90,Mitjana
+9,Castell medieval de construcció,Joguines,Construcció,7,14,59.95,Mitjana
+10,Tren de fusta,Joguines,Construcció,3,8,34.95,Mitjana
+11,Set de construcció magnètica,Joguines,Construcció,3,12,39.90,Alta
+12,Casa de nines de fusta,Joguines,Joc simbòlic,3,9,65.00,Mitjana
+13,Cuineta de joguina,Joguines,Joc simbòlic,3,7,69.95,Mitjana
+14,Maletí de veterinària,Joguines,Joc simbòlic,3,9,19.95,Mitjana
+15,Figurines de dinosaures,Joguines,Figures,3,10,14.90,Mitjana
+16,Figura articulada de superheroi,Joguines,Figures,4,12,17.95,Mitjana
+17,Figura de caganer de joguina,Joguines,Figures,4,14,8.50,Mitjana
+18,Mini gegants de festa major,Joguines,Figures,3,10,12.90,Mitjana
+19,Cotxe teledirigit,Joguines,Vehicles,5,14,39.95,Alta
+20,Circuit de cotxes,Joguines,Vehicles,5,12,44.90,Mitjana
+21,Camió de bombers,Joguines,Vehicles,3,8,24.90,Mitjana
+22,Titelles de bosc,Joguines,Joc simbòlic,3,8,17.50,Baixa
+23,Pissarra magnètica,Joguines,Joc simbòlic,3,8,14.95,Mitjana
+24,Bales de colors,Joguines,Clàssiques,5,12,4.50,Baixa
+25,Baldufa de fusta,Joguines,Clàssiques,4,12,6.95,Mitjana
+26,Mini tió de Nadal,Joguines,Tradició,3,12,8.90,Mitjana
+27,Bombolles de sabó,Joguines,Clàssiques,3,9,3.95,Mitjana
+28,Yo-yo lluminós,Joguines,Clàssiques,6,14,8.95,Mitjana
+29,Joc de cartes de monstres,Jocs de taula,Cartes,6,16,12.95,Alta
+30,Joc cooperatiu de follets,Jocs de taula,Cooperatius,5,13,24.95,Mitjana
+31,Joc de memòria de Catalunya,Jocs de taula,Memòria,3,10,13.90,Mitjana
+32,Joc d'escapada del Pol Nord,Jocs de taula,Estratègia,9,16,24.90,Mitjana
+33,Trencaclosques de 100 peces,Jocs de taula,Puzles,5,10,11.95,Mitjana
+34,Trencaclosques de 500 peces,Jocs de taula,Puzles,9,16,16.90,Mitjana
+35,Escacs magnètics,Jocs de taula,Estratègia,7,16,19.95,Mitjana
+36,Dòmino de fusta,Jocs de taula,Clàssics,4,12,9.95,Mitjana
+37,Joc de paraules en català,Jocs de taula,Paraules,8,16,22.95,Mitjana
+38,Joc de preguntes de cultura pop,Jocs de taula,Preguntes,10,16,18.95,Mitjana
+39,Joc d'habilitat de pingüins,Jocs de taula,Habilitat,4,12,15.90,Mitjana
+40,Joc de daus i aventures,Jocs de taula,Rol,10,16,29.95,Mitjana
+41,Joc de misteris a l'escola,Jocs de taula,Deducció,8,16,19.90,Mitjana
+42,Consola portàtil,Tecnologia,Videojocs,7,16,279.99,Alta
+43,Comandament de videojocs,Tecnologia,Videojocs,8,16,49.90,Mitjana
+44,Videojoc de futbol,Tecnologia,Videojocs,7,16,59.99,Alta
+45,Videojoc de construcció,Tecnologia,Videojocs,7,16,29.99,Alta
+46,Videojoc d'aventures,Tecnologia,Videojocs,10,16,49.99,Mitjana
+47,Auriculars sense fil,Tecnologia,Àudio,10,16,39.95,Alta
+48,Altaveu portàtil,Tecnologia,Àudio,9,16,32.90,Mitjana
+49,Rellotge digital,Tecnologia,Accessoris,6,16,19.95,Mitjana
+50,Rellotge intel·ligent,Tecnologia,Accessoris,9,16,59.95,Mitjana
+51,Tauleta educativa,Tecnologia,Dispositius,6,14,129.90,Mitjana
+52,Mòbil de gamma bàsica,Tecnologia,Dispositius,12,16,169.95,Mitjana
+53,Càmera instantània,Tecnologia,Fotografia,9,16,89.95,Mitjana
+54,Mini impressora de fotos,Tecnologia,Fotografia,10,16,49.95,Mitjana
+55,Llum LED per a l'habitació,Tecnologia,Accessoris,9,16,15.95,Mitjana
+56,Robot programable,Ciència i creativitat,Robòtica,7,16,59.90,Alta
+57,Kit de programació amb llums,Ciència i creativitat,Robòtica,9,16,34.95,Mitjana
+58,Microscopi infantil,Ciència i creativitat,Ciència,6,14,39.95,Mitjana
+59,Telescopi d'iniciació,Ciència i creativitat,Ciència,8,16,79.90,Mitjana
+60,Kit de volcans,Ciència i creativitat,Experiments,5,13,16.90,Mitjana
+61,Kit de cristalls,Ciència i creativitat,Experiments,7,15,18.95,Mitjana
+62,Kit de circuits elèctrics,Ciència i creativitat,Experiments,8,16,29.90,Mitjana
+63,Kit de fòssils de dinosaure,Ciència i creativitat,Experiments,5,12,14.95,Mitjana
+64,Capsa d'aquarel·les,Ciència i creativitat,Art,4,16,12.95,Alta
+65,Retoladors de doble punta,Ciència i creativitat,Art,6,16,19.95,Mitjana
+66,Llibreta de dibuix,Ciència i creativitat,Art,4,16,6.95,Alta
+67,Kit de polseres,Ciència i creativitat,Manualitats,6,15,12.90,Mitjana
+68,Kit de costura creativa,Ciència i creativitat,Manualitats,8,16,17.95,Mitjana
+69,Plastilina de colors,Ciència i creativitat,Manualitats,3,9,9.95,Mitjana
+70,Kit de ceràmica,Ciència i creativitat,Manualitats,7,16,24.95,Mitjana
+71,Origami d'animals,Ciència i creativitat,Manualitats,5,14,9.90,Mitjana
+72,Set de segells i tintes,Ciència i creativitat,Art,3,10,11.90,Mitjana
+73,Bicicleta infantil,Esport i aire lliure,Ciclisme,4,10,149.95,Mitjana
+74,Bicicleta juvenil,Esport i aire lliure,Ciclisme,10,16,219.95,Mitjana
+75,Patinet plegable,Esport i aire lliure,Patinatge,5,16,49.95,Alta
+76,Patins en línia,Esport i aire lliure,Patinatge,6,16,54.95,Mitjana
+77,Monopatí,Esport i aire lliure,Patinatge,8,16,39.95,Mitjana
+78,Casc de bicicleta,Esport i aire lliure,Ciclisme,3,16,24.95,Mitjana
+79,Pilota de futbol,Esport i aire lliure,Pilotes,4,16,19.95,Alta
+80,Pilota de bàsquet,Esport i aire lliure,Pilotes,6,16,21.90,Mitjana
+81,Raquetes de bàdminton,Esport i aire lliure,Raquetes,6,16,19.95,Mitjana
+82,Corda de saltar,Esport i aire lliure,Altres,4,14,6.95,Mitjana
+83,Estel de colors,Esport i aire lliure,Altres,4,14,12.90,Mitjana
+84,Motxilla d'excursió,Esport i aire lliure,Excursionisme,5,16,24.95,Mitjana
+85,Cantimplora reutilitzable,Esport i aire lliure,Excursionisme,3,16,12.95,Mitjana
+86,Llanterna frontal,Esport i aire lliure,Excursionisme,6,16,16.90,Mitjana
+87,Samarreta de futbol,Roba i complements,Esportiva,5,16,39.95,Alta
+88,Mitjons amb tions,Roba i complements,Mitjons,3,16,7.95,Alta
+89,Mitjons de capibara,Roba i complements,Mitjons,4,16,8.50,Mitjana
+90,Pijama de Nadal,Roba i complements,Pijames,3,16,19.95,Mitjana
+91,Dessuadora amb caputxa,Roba i complements,Roba,6,16,29.95,Mitjana
+92,Gorro de llana,Roba i complements,Hivern,3,16,12.95,Mitjana
+93,Guants d'hivern,Roba i complements,Hivern,3,16,9.95,Mitjana
+94,Barretina vermella,Roba i complements,Tradició,3,16,9.90,Mitjana
+95,Sabatilles de casa de drac,Roba i complements,Calçat,3,12,17.95,Mitjana
+96,Motxilla urbana,Roba i complements,Accessoris,7,16,29.95,Mitjana
+97,Bossa de roba amb gat,Roba i complements,Accessoris,8,16,8.95,Mitjana
+98,Conte d'en Patufet,Llibres i cultura,Contes,3,7,9.95,Mitjana
+99,Conte del tió que no cagava,Llibres i cultura,Contes,3,9,12.95,Alta
+100,Contes de dracs i gegants,Llibres i cultura,Contes,4,10,15.95,Mitjana
+101,Àlbum il·lustrat del bosc,Llibres i cultura,Contes,3,8,14.90,Mitjana
+102,Còmic d'aventures en català,Llibres i cultura,Còmics,7,15,14.95,Alta
+103,Manga d'aventures,Llibres i cultura,Còmics,10,16,8.95,Alta
+104,Novel·la de misteri juvenil,Llibres i cultura,Novel·la,9,16,14.95,Mitjana
+105,Novel·la de fantasia juvenil,Llibres i cultura,Novel·la,10,16,18.95,Mitjana
+106,Llibre de curiositats científiques,Llibres i cultura,Divulgació,7,16,16.90,Mitjana
+107,Atles il·lustrat de Catalunya,Llibres i cultura,Divulgació,6,14,18.95,Mitjana
+108,Aprèn Python amb els elfs,Llibres i cultura,Divulgació,10,16,19.95,Mitjana
+109,Diari secret amb cadenat,Llibres i cultura,Papereria,6,14,12.90,Mitjana
+110,Agenda d'adhesius,Llibres i cultura,Papereria,5,12,8.95,Mitjana
+111,Ukelele,Llibres i cultura,Música,7,16,34.95,Mitjana
+112,Harmònica,Llibres i cultura,Música,6,16,11.95,Baixa
+113,Teclat musical,Llibres i cultura,Música,5,16,59.95,Mitjana
+114,Entrada a un parc d'atraccions,Experiències,Oci,4,16,39.95,Alta
+115,Entrada al cinema,Experiències,Oci,4,16,9.50,Alta
+116,Tarda de rocòdrom,Experiències,Esport,7,16,16.00,Mitjana
+117,Taller de cuina en família,Experiències,Tallers,5,16,24.95,Mitjana
+118,Taller de robòtica,Experiències,Tallers,7,16,35.00,Mitjana
+119,Escape room familiar,Experiències,Oci,9,16,22.00,Mitjana
+120,Entrada a un espectacle de titelles,Experiències,Cultura,3,8,10.00,Mitjana
+121,Entrada a un museu de ciència,Experiències,Cultura,5,16,12.00,Mitjana
+122,Tarda de patinatge sobre gel,Experiències,Esport,5,16,15.00,Mitjana
+123,Val per triar la pel·lícula,Experiències,Vals casolans,3,16,0.00,Mitjana
+124,Val per un esmorzar al llit,Experiències,Vals casolans,3,16,0.00,Mitjana
+125,Val per una excursió sorpresa,Experiències,Vals casolans,3,16,0.00,Mitjana
+126,Torró de xocolata,Dolços i tradició,Torrons,3,16,6.50,Alta
+127,Neules de xocolata,Dolços i tradició,Neules,3,16,4.95,Alta
+128,Monedes de xocolata,Dolços i tradició,Xocolata,3,16,3.50,Alta
+129,Galetes amb forma de tió,Dolços i tradició,Galetes,3,16,5.95,Alta
+130,Carbó dolç,Dolços i tradició,Tradició,3,16,3.95,Mitjana
+131,Carbó dolç edició premium,Dolços i tradició,Tradició,5,16,8.95,Baixa
+132,Capsa de bombons,Dolços i tradició,Xocolata,3,16,8.95,Mitjana
+133,Xocolata amb llet,Dolços i tradició,Xocolata,3,16,2.95,Alta
+134,Bossa de llaminadures,Dolços i tradició,Llaminadures,3,16,3.95,Alta
+135,Bastons de caramel,Dolços i tradició,Llaminadures,3,16,2.50,Mitjana
+136,Mandarines de Nadal,Dolços i tradició,Fruita,3,16,2.95,Baixa
+137,Pedra mascota amb certificat,Regals curiosos,Humor,5,16,4.95,Mitjana
+138,Ànec de goma amb barretina,Regals curiosos,Humor,3,16,6.95,Mitjana
+139,Tassa del tió,Regals curiosos,Humor,6,16,9.95,Mitjana
+140,Kit de supervivència als dinars familiars,Regals curiosos,Humor,10,16,12.95,Mitjana
+141,Tió de peluix que fa pets,Regals curiosos,Humor,3,14,16.95,Mitjana
+142,Coixí amb forma de croqueta,Regals curiosos,Humor,5,16,14.95,Mitjana
+143,Mitjons desaparellats a propòsit,Regals curiosos,Humor,5,16,7.95,Mitjana
+144,Calendari de bromes dolentes,Regals curiosos,Humor,8,16,9.90,Mitjana
+145,Val per no parar taula un dia,Regals curiosos,Vals casolans,5,16,0.00,Mitjana
+146,Llibreta de secrets del Grinch,Regals curiosos,Humor,7,16,8.90,Mitjana
+147,Mini llum en forma de núvol,Regals curiosos,Decoració,5,16,13.95,Mitjana
+148,Tassa que canvia de color,Regals curiosos,Humor,7,16,11.95,Mitjana
+149,Caganer de xocolata,Dolços i tradició,Xocolata,3,16,5.95,Mitjana
+150,Bossa de cromos de futbol,Joguines,Col·leccionisme,6,16,4.50,Alta
+151,Cartes col·leccionables de criatures,Joguines,Col·leccionisme,6,16,6.95,Alta
+152,Guitarra d'iniciació,Llibres i cultura,Música,8,16,89.90,Baixa
+153,Peluix de pop reversible,Joguines,Peluixos,3,16,12.95,Mitjana
+154,Set de maquillatge teatral,Ciència i creativitat,Art,6,16,15.95,Mitjana
+155,Motxilla de petits exploradors,Esport i aire lliure,Excursionisme,3,9,19.95,Mitjana

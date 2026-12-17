@@ -1,0 +1,1801 @@
+﻿id_familia,municipi,comarca,provincia,pressupost_nadalenc_eur,te_llar_de_foc,tipus_habitatge,tradicio_principal
+1,Tortosa,Baix Ebre,Tarragona,120,0,Pis,Reis Mags
+2,Solsona,Solsonès,Lleida,295,1,Pis,Reis Mags
+3,Mataró,Maresme,Barcelona,110,1,Casa,Tió de Nadal
+4,Manlleu,Osona,Barcelona,110,0,Casa,Tió de Nadal
+5,El Vendrell,Baix Penedès,Tarragona,375,0,Pis,Tió de Nadal
+6,Reus,Baix Camp,Tarragona,205,0,Pis,Reis Mags
+7,Girona,Gironès,Girona,325,0,Casa,Pare Noel
+8,Barcelona,Barcelonès,Barcelona,110,0,Pis,Reis Mags
+9,Solsona,Solsonès,Lleida,105,0,Casa,Pare Noel
+10,Vic,Osona,Barcelona,255,0,Pis,Tió de Nadal
+11,Granollers,Vallès Oriental,Barcelona,65,0,Pis,Reis Mags
+12,Móra d'Ebre,Ribera d'Ebre,Tarragona,375,0,Pis,Reis Mags
+13,Ripoll,Ripollès,Girona,140,0,Casa,Tió de Nadal
+14,Tàrrega,Urgell,Lleida,140,1,Casa,Reis Mags
+15,Tremp,Pallars Jussà,Lleida,260,1,Casa,Tió de Nadal
+16,Barcelona,Barcelonès,Barcelona,255,0,Pis,Reis Mags
+17,Badalona,Barcelonès,Barcelona,175,0,Pis,Reis Mags
+18,Sabadell,Vallès Occidental,Barcelona,375,1,Pis,Amic invisible
+19,Terrassa,Vallès Occidental,Barcelona,165,0,Pis,Reis Mags
+20,Rubí,Vallès Occidental,Barcelona,140,0,Casa,Tió de Nadal
+21,Sitges,Garraf,Barcelona,290,0,Pis,Reis Mags
+22,Valls,Alt Camp,Tarragona,60,0,Pis,Reis Mags
+23,Girona,Gironès,Girona,330,0,Pis,Reis Mags
+24,Girona,Gironès,Girona,310,0,Pis,Tió de Nadal
+25,Sabadell,Vallès Occidental,Barcelona,190,0,Pis,Reis Mags
+26,Barcelona,Barcelonès,Barcelona,385,0,Pis,Tió de Nadal
+27,Sitges,Garraf,Barcelona,245,1,Pis,Pare Noel
+28,Balaguer,Noguera,Lleida,445,0,Pis,Reis Mags
+29,Olot,Garrotxa,Girona,145,0,Casa,Reis Mags
+30,Ripoll,Ripollès,Girona,230,0,Pis,Tió de Nadal
+31,Barcelona,Barcelonès,Barcelona,720,0,Pis,Reis Mags
+32,Vilanova i la Geltrú,Garraf,Barcelona,165,0,Casa,Reis Mags
+33,Terrassa,Vallès Occidental,Barcelona,570,0,Casa,Pare Noel
+34,Lleida,Segrià,Lleida,460,0,Pis,Pare Noel
+35,Lleida,Segrià,Lleida,245,0,Pis,Tió de Nadal
+36,Cornellà de Llobregat,Baix Llobregat,Barcelona,265,0,Pis,Reis Mags
+37,L'Hospitalet de Llobregat,Barcelonès,Barcelona,80,1,Casa,Reis Mags
+38,Badalona,Barcelonès,Barcelona,240,0,Pis,Reis Mags
+39,Gandesa,Terra Alta,Tarragona,220,0,Pis,Tió de Nadal
+40,Barcelona,Barcelonès,Barcelona,175,0,Pis,Tió de Nadal
+41,L'Hospitalet de Llobregat,Barcelonès,Barcelona,210,0,Pis,Reis Mags
+42,Manresa,Bages,Barcelona,160,0,Pis,Pare Noel
+43,Barcelona,Barcelonès,Barcelona,230,0,Pis,Reis Mags
+44,Salou,Tarragonès,Tarragona,405,1,Casa,Reis Mags
+45,Blanes,Selva,Girona,195,0,Pis,Reis Mags
+46,Arenys de Mar,Maresme,Barcelona,260,1,Casa,Reis Mags
+47,Manlleu,Osona,Barcelona,615,1,Casa,Reis Mags
+48,Badalona,Barcelonès,Barcelona,265,1,Casa,Reis Mags
+49,Berga,Berguedà,Barcelona,150,0,Pis,Reis Mags
+50,Barcelona,Barcelonès,Barcelona,90,0,Pis,Reis Mags
+51,Valls,Alt Camp,Tarragona,190,0,Casa,Reis Mags
+52,La Seu d'Urgell,Alt Urgell,Lleida,445,0,Pis,Reis Mags
+53,Cervera,Segarra,Lleida,390,0,Casa,Pare Noel
+54,Santa Coloma de Gramenet,Barcelonès,Barcelona,265,0,Pis,Tió de Nadal
+55,Falset,Priorat,Tarragona,200,0,Casa,Reis Mags
+56,Arenys de Mar,Maresme,Barcelona,145,1,Casa,Pare Noel
+57,Sant Boi de Llobregat,Baix Llobregat,Barcelona,150,0,Pis,Reis Mags
+58,La Seu d'Urgell,Alt Urgell,Lleida,145,0,Pis,Reis Mags
+59,Tortosa,Baix Ebre,Tarragona,140,1,Pis,Reis Mags
+60,Cerdanyola del Vallès,Vallès Occidental,Barcelona,240,1,Casa,Tió de Nadal
+61,Amposta,Montsià,Tarragona,140,0,Pis,Reis Mags
+62,Vic,Osona,Barcelona,190,1,Casa,Reis Mags
+63,Prats de Lluçanès,Lluçanès,Barcelona,240,0,Pis,Tió de Nadal
+64,Barcelona,Barcelonès,Barcelona,220,1,Casa,Tió de Nadal
+65,L'Hospitalet de Llobregat,Barcelonès,Barcelona,175,0,Pis,Reis Mags
+66,Prats de Lluçanès,Lluçanès,Barcelona,190,0,Pis,Reis Mags
+67,Reus,Baix Camp,Tarragona,265,0,Pis,Tió de Nadal
+68,Barcelona,Barcelonès,Barcelona,160,0,Pis,Tió de Nadal
+69,Badalona,Barcelonès,Barcelona,80,1,Casa,Tió de Nadal
+70,Sabadell,Vallès Occidental,Barcelona,125,0,Pis,Pare Noel
+71,Girona,Gironès,Girona,110,0,Pis,Pare Noel
+72,Santa Coloma de Gramenet,Barcelonès,Barcelona,165,0,Pis,Tió de Nadal
+73,Vilafranca del Penedès,Alt Penedès,Barcelona,270,1,Casa,Reis Mags
+74,Rubí,Vallès Occidental,Barcelona,150,0,Pis,Reis Mags
+75,Barcelona,Barcelonès,Barcelona,185,0,Pis,Tió de Nadal
+76,Puigcerdà,Cerdanya,Girona,210,0,Pis,Tió de Nadal
+77,Girona,Gironès,Girona,545,0,Pis,Pare Noel
+78,Barcelona,Barcelonès,Barcelona,370,0,Pis,Reis Mags
+79,Figueres,Alt Empordà,Girona,90,1,Casa,Tió de Nadal
+80,Santa Coloma de Gramenet,Barcelonès,Barcelona,220,0,Pis,Reis Mags
+81,Barcelona,Barcelonès,Barcelona,425,0,Pis,Tió de Nadal
+82,Tremp,Pallars Jussà,Lleida,140,0,Pis,Tió de Nadal
+83,Santa Coloma de Gramenet,Barcelonès,Barcelona,405,0,Pis,Pare Noel
+84,Terrassa,Vallès Occidental,Barcelona,255,0,Pis,Tió de Nadal
+85,Mataró,Maresme,Barcelona,180,0,Pis,Tió de Nadal
+86,Girona,Gironès,Girona,95,1,Casa,Tió de Nadal
+87,L'Hospitalet de Llobregat,Barcelonès,Barcelona,195,0,Pis,Reis Mags
+88,Premià de Mar,Maresme,Barcelona,300,1,Casa,Tió de Nadal
+89,Santa Coloma de Gramenet,Barcelonès,Barcelona,235,0,Pis,Tió de Nadal
+90,Mollet del Vallès,Vallès Oriental,Barcelona,290,0,Pis,Tió de Nadal
+91,Tortosa,Baix Ebre,Tarragona,185,0,Casa,Reis Mags
+92,Barcelona,Barcelonès,Barcelona,75,0,Pis,Tió de Nadal
+93,Lleida,Segrià,Lleida,205,0,Casa,Reis Mags
+94,Barcelona,Barcelonès,Barcelona,135,0,Pis,Tió de Nadal
+95,Berga,Berguedà,Barcelona,320,0,Pis,Reis Mags
+96,Sant Boi de Llobregat,Baix Llobregat,Barcelona,235,1,Casa,Tió de Nadal
+97,Sabadell,Vallès Occidental,Barcelona,480,0,Pis,Pare Noel
+98,Sant Cugat del Vallès,Vallès Occidental,Barcelona,180,0,Pis,Reis Mags
+99,Cornellà de Llobregat,Baix Llobregat,Barcelona,295,0,Casa,Tió de Nadal
+100,Santa Coloma de Gramenet,Barcelonès,Barcelona,155,0,Pis,Tió de Nadal
+101,Manresa,Bages,Barcelona,95,1,Casa,Tió de Nadal
+102,Banyoles,Pla de l'Estany,Girona,100,1,Casa,Reis Mags
+103,Cerdanyola del Vallès,Vallès Occidental,Barcelona,485,0,Casa,Reis Mags
+104,Cerdanyola del Vallès,Vallès Occidental,Barcelona,380,1,Casa,Pare Noel
+105,Tortosa,Baix Ebre,Tarragona,125,0,Pis,Pare Noel
+106,Granollers,Vallès Oriental,Barcelona,130,0,Casa,Reis Mags
+107,Lleida,Segrià,Lleida,240,0,Pis,Reis Mags
+108,Cornellà de Llobregat,Baix Llobregat,Barcelona,220,0,Casa,Olentzero
+109,Sabadell,Vallès Occidental,Barcelona,115,0,Pis,Tió de Nadal
+110,Valls,Alt Camp,Tarragona,65,0,Pis,Reis Mags
+111,Berga,Berguedà,Barcelona,350,0,Pis,Reis Mags
+112,Tarragona,Tarragonès,Tarragona,195,0,Casa,Pare Noel
+113,Cambrils,Baix Camp,Tarragona,390,1,Casa,Tió de Nadal
+114,Tarragona,Tarragonès,Tarragona,155,0,Pis,Pare Noel
+115,Balaguer,Noguera,Lleida,340,0,Casa,Reis Mags
+116,Igualada,Anoia,Barcelona,125,0,Casa,Reis Mags
+117,Barcelona,Barcelonès,Barcelona,305,0,Pis,Pare Noel
+118,Reus,Baix Camp,Tarragona,430,0,Pis,Tió de Nadal
+119,Vilanova i la Geltrú,Garraf,Barcelona,185,0,Casa,Tió de Nadal
+120,Tàrrega,Urgell,Lleida,190,0,Casa,Tió de Nadal
+121,Reus,Baix Camp,Tarragona,275,1,Casa,Reis Mags
+122,L'Hospitalet de Llobregat,Barcelonès,Barcelona,105,1,Pis,Tió de Nadal
+123,Valls,Alt Camp,Tarragona,170,1,Casa,Tió de Nadal
+124,Barcelona,Barcelonès,Barcelona,170,0,Pis,Reis Mags
+125,Igualada,Anoia,Barcelona,180,0,Pis,Reis Mags
+126,Girona,Gironès,Girona,120,0,Pis,Pare Noel
+127,Premià de Mar,Maresme,Barcelona,135,0,Pis,Pare Noel
+128,El Vendrell,Baix Penedès,Tarragona,165,0,Pis,Reis Mags
+129,Les Borges Blanques,Garrigues,Lleida,130,0,Casa,Pare Noel
+130,Barcelona,Barcelonès,Barcelona,265,1,Casa,Reis Mags
+131,Moià,Moianès,Barcelona,745,0,Casa,Tió de Nadal
+132,El Pont de Suert,Alta Ribagorça,Lleida,175,0,Pis,Tió de Nadal
+133,Barcelona,Barcelonès,Barcelona,385,0,Pis,Reis Mags
+134,Banyoles,Pla de l'Estany,Girona,350,0,Pis,Reis Mags
+135,L'Hospitalet de Llobregat,Barcelonès,Barcelona,375,0,Pis,Tió de Nadal
+136,L'Hospitalet de Llobregat,Barcelonès,Barcelona,230,0,Pis,Pare Noel
+137,Barcelona,Barcelonès,Barcelona,280,1,Casa,Tió de Nadal
+138,Cerdanyola del Vallès,Vallès Occidental,Barcelona,245,1,Casa,Pare Noel
+139,Olot,Garrotxa,Girona,280,0,Pis,Olentzero
+140,Rubí,Vallès Occidental,Barcelona,370,0,Casa,Tió de Nadal
+141,Vic,Osona,Barcelona,210,1,Casa,Reis Mags
+142,Girona,Gironès,Girona,180,0,Pis,Reis Mags
+143,Granollers,Vallès Oriental,Barcelona,615,0,Pis,Tió de Nadal
+144,Salou,Tarragonès,Tarragona,90,1,Pis,Tió de Nadal
+145,Barcelona,Barcelonès,Barcelona,880,0,Pis,Pare Noel
+146,Rubí,Vallès Occidental,Barcelona,255,0,Pis,Tió de Nadal
+147,Olot,Garrotxa,Girona,145,0,Pis,Apalpador
+148,Figueres,Alt Empordà,Girona,325,0,Casa,Tió de Nadal
+149,Badalona,Barcelonès,Barcelona,155,0,Pis,Tió de Nadal
+150,Barcelona,Barcelonès,Barcelona,435,1,Casa,Tió de Nadal
+151,Móra d'Ebre,Ribera d'Ebre,Tarragona,250,1,Pis,Tió de Nadal
+152,L'Hospitalet de Llobregat,Barcelonès,Barcelona,370,0,Pis,Tió de Nadal
+153,Figueres,Alt Empordà,Girona,130,0,Pis,Pare Noel
+154,Barcelona,Barcelonès,Barcelona,195,0,Pis,Pare Noel
+155,Terrassa,Vallès Occidental,Barcelona,110,0,Pis,Reis Mags
+156,Cervera,Segarra,Lleida,190,1,Casa,Reis Mags
+157,Sant Feliu de Guíxols,Baix Empordà,Girona,240,1,Casa,Reis Mags
+158,Mollet del Vallès,Vallès Oriental,Barcelona,420,0,Pis,Reis Mags
+159,Sant Boi de Llobregat,Baix Llobregat,Barcelona,245,0,Casa,Reis Mags
+160,Olot,Garrotxa,Girona,180,0,Casa,Pare Noel
+161,Montblanc,Conca de Barberà,Tarragona,330,0,Pis,Tió de Nadal
+162,Sabadell,Vallès Occidental,Barcelona,680,0,Pis,Reis Mags
+163,Cornellà de Llobregat,Baix Llobregat,Barcelona,65,1,Casa,Pare Noel
+164,Vilanova i la Geltrú,Garraf,Barcelona,260,0,Casa,Reis Mags
+165,Barcelona,Barcelonès,Barcelona,195,0,Pis,Reis Mags
+166,Lleida,Segrià,Lleida,365,0,Pis,Reis Mags
+167,Sant Boi de Llobregat,Baix Llobregat,Barcelona,420,0,Pis,Tió de Nadal
+168,Lleida,Segrià,Lleida,345,0,Pis,Tió de Nadal
+169,Berga,Berguedà,Barcelona,255,1,Casa,Tió de Nadal
+170,Lleida,Segrià,Lleida,145,0,Casa,Tió de Nadal
+171,Santa Coloma de Gramenet,Barcelonès,Barcelona,410,0,Pis,Reis Mags
+172,Girona,Gironès,Girona,250,0,Pis,Pare Noel
+173,Barcelona,Barcelonès,Barcelona,410,0,Pis,Tió de Nadal
+174,Figueres,Alt Empordà,Girona,180,0,Pis,Pare Noel
+175,Barcelona,Barcelonès,Barcelona,255,0,Pis,Reis Mags
+176,Cornellà de Llobregat,Baix Llobregat,Barcelona,145,0,Pis,Reis Mags
+177,El Pont de Suert,Alta Ribagorça,Lleida,250,0,Pis,Tió de Nadal
+178,Blanes,Selva,Girona,125,0,Casa,Tió de Nadal
+179,Prats de Lluçanès,Lluçanès,Barcelona,120,1,Casa,Reis Mags
+180,Vilafranca del Penedès,Alt Penedès,Barcelona,210,0,Pis,Reis Mags
+181,Terrassa,Vallès Occidental,Barcelona,120,0,Pis,Tió de Nadal
+182,Olot,Garrotxa,Girona,155,0,Pis,Reis Mags
+183,Cervera,Segarra,Lleida,220,0,Pis,Reis Mags
+184,Balaguer,Noguera,Lleida,225,0,Casa,Reis Mags
+185,Premià de Mar,Maresme,Barcelona,430,0,Pis,Reis Mags
+186,Tortosa,Baix Ebre,Tarragona,170,0,Pis,Tió de Nadal
+187,Tortosa,Baix Ebre,Tarragona,150,1,Casa,Reis Mags
+188,Mataró,Maresme,Barcelona,100,0,Pis,Tió de Nadal
+189,Barcelona,Barcelonès,Barcelona,110,1,Casa,Reis Mags
+190,Tarragona,Tarragonès,Tarragona,105,0,Casa,Reis Mags
+191,Lleida,Segrià,Lleida,215,0,Pis,Tió de Nadal
+192,L'Hospitalet de Llobregat,Barcelonès,Barcelona,80,0,Pis,Tió de Nadal
+193,Figueres,Alt Empordà,Girona,300,0,Pis,Tió de Nadal
+194,Lleida,Segrià,Lleida,255,0,Pis,Reis Mags
+195,Valls,Alt Camp,Tarragona,195,1,Casa,Reis Mags
+196,Igualada,Anoia,Barcelona,230,0,Pis,Tió de Nadal
+197,Martorell,Baix Llobregat,Barcelona,310,0,Casa,Reis Mags
+198,Sant Cugat del Vallès,Vallès Occidental,Barcelona,115,0,Casa,Tió de Nadal
+199,Figueres,Alt Empordà,Girona,150,0,Pis,Reis Mags
+200,Girona,Gironès,Girona,325,0,Pis,Reis Mags
+201,Santa Coloma de Gramenet,Barcelonès,Barcelona,205,0,Pis,Tió de Nadal
+202,Tarragona,Tarragonès,Tarragona,240,0,Pis,Tió de Nadal
+203,Sant Boi de Llobregat,Baix Llobregat,Barcelona,85,0,Casa,Tió de Nadal
+204,Barcelona,Barcelonès,Barcelona,400,1,Casa,Pare Noel
+205,Vilafranca del Penedès,Alt Penedès,Barcelona,170,0,Pis,Reis Mags
+206,Granollers,Vallès Oriental,Barcelona,205,1,Casa,Reis Mags
+207,Berga,Berguedà,Barcelona,315,1,Casa,Tió de Nadal
+208,Barcelona,Barcelonès,Barcelona,255,0,Pis,Reis Mags
+209,Lleida,Segrià,Lleida,100,0,Pis,Tió de Nadal
+210,Vic,Osona,Barcelona,190,0,Pis,Reis Mags
+211,Badalona,Barcelonès,Barcelona,360,0,Pis,Tió de Nadal
+212,Sant Cugat del Vallès,Vallès Occidental,Barcelona,185,0,Pis,Pare Noel
+213,Amposta,Montsià,Tarragona,210,0,Pis,Reis Mags
+214,Amposta,Montsià,Tarragona,210,0,Casa,Tió de Nadal
+215,Vilafranca del Penedès,Alt Penedès,Barcelona,325,1,Casa,Tió de Nadal
+216,Terrassa,Vallès Occidental,Barcelona,240,0,Pis,Reis Mags
+217,Palafrugell,Baix Empordà,Girona,145,0,Casa,Reis Mags
+218,Sant Cugat del Vallès,Vallès Occidental,Barcelona,245,0,Pis,Tió de Nadal
+219,Cardedeu,Vallès Oriental,Barcelona,230,0,Casa,Reis Mags
+220,Barcelona,Barcelonès,Barcelona,435,0,Pis,Tió de Nadal
+221,El Vendrell,Baix Penedès,Tarragona,195,0,Pis,Tió de Nadal
+222,Amposta,Montsià,Tarragona,495,0,Casa,Reis Mags
+223,Barcelona,Barcelonès,Barcelona,420,0,Pis,Pare Noel
+224,Girona,Gironès,Girona,230,0,Casa,Reis Mags
+225,Lleida,Segrià,Lleida,245,0,Pis,Pare Noel
+226,Valls,Alt Camp,Tarragona,170,1,Casa,Tió de Nadal
+227,Tremp,Pallars Jussà,Lleida,130,0,Casa,Tió de Nadal
+228,Manresa,Bages,Barcelona,140,0,Casa,Pare Noel
+229,Reus,Baix Camp,Tarragona,205,0,Pis,Pare Noel
+230,Lleida,Segrià,Lleida,340,0,Pis,Reis Mags
+231,Olot,Garrotxa,Girona,270,0,Pis,Tió de Nadal
+232,Amposta,Montsià,Tarragona,170,0,Pis,Reis Mags
+233,Puigcerdà,Cerdanya,Girona,370,0,Pis,Reis Mags
+234,Barcelona,Barcelonès,Barcelona,445,0,Casa,Reis Mags
+235,Gandesa,Terra Alta,Tarragona,290,0,Casa,Reis Mags
+236,Figueres,Alt Empordà,Girona,100,0,Pis,Tió de Nadal
+237,Vic,Osona,Barcelona,115,0,Pis,Reis Mags
+238,Figueres,Alt Empordà,Girona,260,0,Casa,Tió de Nadal
+239,Manresa,Bages,Barcelona,145,0,Pis,Reis Mags
+240,Barcelona,Barcelonès,Barcelona,135,0,Pis,Tió de Nadal
+241,Berga,Berguedà,Barcelona,150,0,Pis,Reis Mags
+242,Barcelona,Barcelonès,Barcelona,250,0,Pis,Tió de Nadal
+243,Rubí,Vallès Occidental,Barcelona,200,0,Pis,Reis Mags
+244,Castelldefels,Baix Llobregat,Barcelona,145,0,Pis,Tió de Nadal
+245,Sabadell,Vallès Occidental,Barcelona,290,0,Pis,Reis Mags
+246,L'Hospitalet de Llobregat,Barcelonès,Barcelona,295,0,Pis,Pare Noel
+247,Santa Coloma de Gramenet,Barcelonès,Barcelona,190,0,Pis,Tió de Nadal
+248,Figueres,Alt Empordà,Girona,65,1,Casa,Reis Mags
+249,Tarragona,Tarragonès,Tarragona,160,0,Pis,Tió de Nadal
+250,Barcelona,Barcelonès,Barcelona,110,0,Pis,Reis Mags
+251,Badalona,Barcelonès,Barcelona,290,0,Pis,Tió de Nadal
+252,Barcelona,Barcelonès,Barcelona,170,0,Pis,Reis Mags
+253,Falset,Priorat,Tarragona,195,0,Pis,Reis Mags
+254,Mataró,Maresme,Barcelona,230,1,Casa,Reis Mags
+255,Castelldefels,Baix Llobregat,Barcelona,175,0,Casa,Tió de Nadal
+256,Vic,Osona,Barcelona,185,1,Casa,Reis Mags
+257,El Pont de Suert,Alta Ribagorça,Lleida,200,0,Pis,Reis Mags
+258,Vilafranca del Penedès,Alt Penedès,Barcelona,120,0,Casa,Pare Noel
+259,Salou,Tarragonès,Tarragona,120,0,Casa,Reis Mags
+260,Móra d'Ebre,Ribera d'Ebre,Tarragona,150,0,Pis,Tió de Nadal
+261,Lleida,Segrià,Lleida,160,1,Casa,Reis Mags
+262,Lleida,Segrià,Lleida,185,0,Pis,Pare Noel
+263,Badalona,Barcelonès,Barcelona,150,1,Casa,Reis Mags
+264,Igualada,Anoia,Barcelona,155,0,Pis,Reis Mags
+265,Terrassa,Vallès Occidental,Barcelona,175,0,Pis,Reis Mags
+266,Cardedeu,Vallès Oriental,Barcelona,115,1,Casa,Reis Mags
+267,Palafrugell,Baix Empordà,Girona,170,0,Pis,Tió de Nadal
+268,Barcelona,Barcelonès,Barcelona,510,0,Casa,Olentzero
+269,Barcelona,Barcelonès,Barcelona,175,0,Pis,Pare Noel
+270,Mataró,Maresme,Barcelona,200,0,Pis,Reis Mags
+271,Móra d'Ebre,Ribera d'Ebre,Tarragona,355,0,Pis,Pare Noel
+272,Barcelona,Barcelonès,Barcelona,265,0,Pis,Reis Mags
+273,L'Hospitalet de Llobregat,Barcelonès,Barcelona,190,0,Pis,Reis Mags
+274,Sant Boi de Llobregat,Baix Llobregat,Barcelona,560,1,Pis,Pare Noel
+275,Sabadell,Vallès Occidental,Barcelona,280,0,Pis,Reis Mags
+276,Rubí,Vallès Occidental,Barcelona,135,0,Casa,Tió de Nadal
+277,Terrassa,Vallès Occidental,Barcelona,160,0,Pis,Tió de Nadal
+278,Reus,Baix Camp,Tarragona,330,0,Pis,Reis Mags
+279,Gandesa,Terra Alta,Tarragona,125,0,Pis,Tió de Nadal
+280,L'Hospitalet de Llobregat,Barcelonès,Barcelona,140,0,Pis,Reis Mags
+281,Vic,Osona,Barcelona,130,0,Casa,Reis Mags
+282,Manlleu,Osona,Barcelona,200,0,Casa,Reis Mags
+283,Sant Boi de Llobregat,Baix Llobregat,Barcelona,470,0,Pis,Tió de Nadal
+284,Arenys de Mar,Maresme,Barcelona,160,1,Casa,Reis Mags
+285,Barcelona,Barcelonès,Barcelona,110,0,Pis,Reis Mags
+286,Tarragona,Tarragonès,Tarragona,165,0,Pis,Tió de Nadal
+287,Olot,Garrotxa,Girona,200,0,Casa,Tió de Nadal
+288,Lleida,Segrià,Lleida,120,1,Casa,Tió de Nadal
+289,Mollet del Vallès,Vallès Oriental,Barcelona,465,0,Pis,Olentzero
+290,Mollet del Vallès,Vallès Oriental,Barcelona,240,0,Casa,Tió de Nadal
+291,Barcelona,Barcelonès,Barcelona,260,0,Pis,Reis Mags
+292,Barcelona,Barcelonès,Barcelona,335,0,Pis,Pare Noel
+293,Amposta,Montsià,Tarragona,320,0,Pis,Tió de Nadal
+294,Barcelona,Barcelonès,Barcelona,285,0,Casa,Reis Mags
+295,Tàrrega,Urgell,Lleida,195,0,Pis,Reis Mags
+296,Granollers,Vallès Oriental,Barcelona,200,0,Pis,Tió de Nadal
+297,Mataró,Maresme,Barcelona,315,1,Casa,Tió de Nadal
+298,Vilanova i la Geltrú,Garraf,Barcelona,150,0,Casa,Reis Mags
+299,Tremp,Pallars Jussà,Lleida,130,0,Pis,Reis Mags
+300,Sabadell,Vallès Occidental,Barcelona,215,0,Pis,Pare Noel
+301,Falset,Priorat,Tarragona,265,1,Pis,Tió de Nadal
+302,Salt,Gironès,Girona,345,1,Casa,Reis Mags
+303,Sabadell,Vallès Occidental,Barcelona,375,0,Pis,Pare Noel
+304,Cervera,Segarra,Lleida,165,1,Casa,Reis Mags
+305,Barcelona,Barcelonès,Barcelona,200,0,Pis,Tió de Nadal
+306,Valls,Alt Camp,Tarragona,220,0,Pis,Reis Mags
+307,Arenys de Mar,Maresme,Barcelona,185,0,Pis,Reis Mags
+308,Sabadell,Vallès Occidental,Barcelona,75,0,Pis,Reis Mags
+309,Tarragona,Tarragonès,Tarragona,160,1,Pis,Reis Mags
+310,Sant Cugat del Vallès,Vallès Occidental,Barcelona,75,0,Pis,Pare Noel
+311,Manresa,Bages,Barcelona,230,0,Pis,Tió de Nadal
+312,Cervera,Segarra,Lleida,240,0,Pis,Tió de Nadal
+313,Santa Coloma de Farners,Selva,Girona,125,0,Pis,Reis Mags
+314,Barcelona,Barcelonès,Barcelona,365,0,Pis,Olentzero
+315,Manresa,Bages,Barcelona,380,0,Pis,Reis Mags
+316,Puigcerdà,Cerdanya,Girona,195,0,Pis,Reis Mags
+317,Vilafranca del Penedès,Alt Penedès,Barcelona,160,0,Pis,Tió de Nadal
+318,Vic,Osona,Barcelona,100,0,Pis,Tió de Nadal
+319,Balaguer,Noguera,Lleida,225,0,Pis,Reis Mags
+320,Tortosa,Baix Ebre,Tarragona,125,0,Pis,Reis Mags
+321,Moià,Moianès,Barcelona,280,0,Casa,Pare Noel
+322,Sabadell,Vallès Occidental,Barcelona,130,0,Pis,Reis Mags
+323,Falset,Priorat,Tarragona,400,0,Casa,Reis Mags
+324,L'Hospitalet de Llobregat,Barcelonès,Barcelona,180,0,Pis,Tió de Nadal
+325,Lleida,Segrià,Lleida,210,0,Pis,Pare Noel
+326,Figueres,Alt Empordà,Girona,335,0,Pis,Pare Noel
+327,Sant Cugat del Vallès,Vallès Occidental,Barcelona,90,1,Casa,Tió de Nadal
+328,Mollet del Vallès,Vallès Oriental,Barcelona,540,0,Pis,Tió de Nadal
+329,Barcelona,Barcelonès,Barcelona,195,0,Pis,Tió de Nadal
+330,Barcelona,Barcelonès,Barcelona,355,0,Pis,Reis Mags
+331,Mollerussa,Pla d'Urgell,Lleida,145,1,Casa,Reis Mags
+332,Cornellà de Llobregat,Baix Llobregat,Barcelona,155,1,Casa,Pare Noel
+333,Girona,Gironès,Girona,205,0,Pis,Tió de Nadal
+334,Terrassa,Vallès Occidental,Barcelona,170,0,Pis,Tió de Nadal
+335,Manresa,Bages,Barcelona,105,0,Pis,Pare Noel
+336,L'Hospitalet de Llobregat,Barcelonès,Barcelona,135,0,Pis,Reis Mags
+337,Lleida,Segrià,Lleida,165,0,Pis,Tió de Nadal
+338,Rubí,Vallès Occidental,Barcelona,150,1,Casa,Tió de Nadal
+339,Lleida,Segrià,Lleida,115,0,Casa,Reis Mags
+340,Barcelona,Barcelonès,Barcelona,490,1,Pis,Pare Noel
+341,Lleida,Segrià,Lleida,345,0,Pis,Reis Mags
+342,Amposta,Montsià,Tarragona,340,0,Pis,Tió de Nadal
+343,Terrassa,Vallès Occidental,Barcelona,235,0,Pis,Tió de Nadal
+344,Vilanova i la Geltrú,Garraf,Barcelona,370,0,Pis,Reis Mags
+345,Badalona,Barcelonès,Barcelona,260,0,Pis,Reis Mags
+346,Mollerussa,Pla d'Urgell,Lleida,165,0,Pis,Reis Mags
+347,Reus,Baix Camp,Tarragona,135,0,Pis,Reis Mags
+348,Reus,Baix Camp,Tarragona,245,0,Pis,Tió de Nadal
+349,Tremp,Pallars Jussà,Lleida,80,0,Pis,Tió de Nadal
+350,Santa Coloma de Farners,Selva,Girona,210,0,Pis,Reis Mags
+351,L'Hospitalet de Llobregat,Barcelonès,Barcelona,245,0,Pis,Pare Noel
+352,Manresa,Bages,Barcelona,175,0,Pis,Tió de Nadal
+353,Girona,Gironès,Girona,375,0,Pis,Pare Noel
+354,Tortosa,Baix Ebre,Tarragona,345,0,Pis,Reis Mags
+355,Rubí,Vallès Occidental,Barcelona,105,0,Pis,Olentzero
+356,Cambrils,Baix Camp,Tarragona,195,0,Pis,Reis Mags
+357,Castelldefels,Baix Llobregat,Barcelona,255,0,Pis,Reis Mags
+358,Santa Coloma de Gramenet,Barcelonès,Barcelona,1010,0,Pis,Reis Mags
+359,Mollet del Vallès,Vallès Oriental,Barcelona,375,0,Pis,Tió de Nadal
+360,Barcelona,Barcelonès,Barcelona,130,1,Casa,Reis Mags
+361,Santa Coloma de Farners,Selva,Girona,165,0,Pis,Reis Mags
+362,Manresa,Bages,Barcelona,260,0,Pis,Tió de Nadal
+363,Cambrils,Baix Camp,Tarragona,450,1,Casa,Reis Mags
+364,Gandesa,Terra Alta,Tarragona,205,0,Pis,Reis Mags
+365,Cornellà de Llobregat,Baix Llobregat,Barcelona,115,0,Pis,Tió de Nadal
+366,Terrassa,Vallès Occidental,Barcelona,230,0,Casa,Reis Mags
+367,Badalona,Barcelonès,Barcelona,225,0,Pis,Pare Noel
+368,Badalona,Barcelonès,Barcelona,480,0,Pis,Tió de Nadal
+369,L'Hospitalet de Llobregat,Barcelonès,Barcelona,90,0,Pis,Pare Noel
+370,Barcelona,Barcelonès,Barcelona,180,0,Pis,Pare Noel
+371,Vilanova i la Geltrú,Garraf,Barcelona,305,0,Pis,Reis Mags
+372,Castelldefels,Baix Llobregat,Barcelona,170,1,Casa,Reis Mags
+373,Figueres,Alt Empordà,Girona,260,1,Casa,Tió de Nadal
+374,Barcelona,Barcelonès,Barcelona,460,0,Pis,Reis Mags
+375,Sabadell,Vallès Occidental,Barcelona,135,0,Pis,Reis Mags
+376,Sabadell,Vallès Occidental,Barcelona,375,0,Pis,Reis Mags
+377,Mataró,Maresme,Barcelona,170,0,Pis,Reis Mags
+378,Girona,Gironès,Girona,190,0,Pis,Reis Mags
+379,Sitges,Garraf,Barcelona,755,0,Pis,Pare Noel
+380,Cornellà de Llobregat,Baix Llobregat,Barcelona,165,0,Pis,Tió de Nadal
+381,Santa Coloma de Gramenet,Barcelonès,Barcelona,225,0,Pis,Pare Noel
+382,Barcelona,Barcelonès,Barcelona,115,0,Casa,Reis Mags
+383,Granollers,Vallès Oriental,Barcelona,380,0,Casa,Pare Noel
+384,Cornellà de Llobregat,Baix Llobregat,Barcelona,155,0,Casa,Reis Mags
+385,Cardedeu,Vallès Oriental,Barcelona,315,0,Pis,Reis Mags
+386,Granollers,Vallès Oriental,Barcelona,285,0,Pis,Reis Mags
+387,Prats de Lluçanès,Lluçanès,Barcelona,100,0,Pis,Tió de Nadal
+388,Valls,Alt Camp,Tarragona,160,0,Pis,Reis Mags
+389,Vilanova i la Geltrú,Garraf,Barcelona,300,0,Pis,Pare Noel
+390,Tarragona,Tarragonès,Tarragona,190,0,Pis,Reis Mags
+391,Sabadell,Vallès Occidental,Barcelona,220,0,Pis,Reis Mags
+392,Sort,Pallars Sobirà,Lleida,160,1,Casa,Pare Noel
+393,Badalona,Barcelonès,Barcelona,210,0,Pis,Pare Noel
+394,Granollers,Vallès Oriental,Barcelona,130,1,Casa,Pare Noel
+395,Manlleu,Osona,Barcelona,235,0,Pis,Tió de Nadal
+396,Girona,Gironès,Girona,360,0,Casa,Reis Mags
+397,Balaguer,Noguera,Lleida,145,0,Pis,Reis Mags
+398,Vilanova i la Geltrú,Garraf,Barcelona,225,1,Casa,Pare Noel
+399,La Seu d'Urgell,Alt Urgell,Lleida,195,1,Casa,Pare Noel
+400,Barcelona,Barcelonès,Barcelona,280,0,Pis,Reis Mags
+401,Barcelona,Barcelonès,Barcelona,305,0,Pis,Reis Mags
+402,Vielha,Aran,Lleida,210,0,Pis,Reis Mags
+403,Badalona,Barcelonès,Barcelona,130,0,Pis,Tió de Nadal
+404,Puigcerdà,Cerdanya,Girona,110,0,Pis,Tió de Nadal
+405,Tarragona,Tarragonès,Tarragona,95,0,Pis,Pare Noel
+406,Salt,Gironès,Girona,270,0,Pis,Pare Noel
+407,Barcelona,Barcelonès,Barcelona,135,0,Pis,Reis Mags
+408,Montblanc,Conca de Barberà,Tarragona,510,1,Casa,Tió de Nadal
+409,Barcelona,Barcelonès,Barcelona,115,0,Pis,Pare Noel
+410,L'Hospitalet de Llobregat,Barcelonès,Barcelona,430,1,Casa,Pare Noel
+411,Lleida,Segrià,Lleida,105,0,Pis,Reis Mags
+412,Cerdanyola del Vallès,Vallès Occidental,Barcelona,260,0,Pis,Pare Noel
+413,Sabadell,Vallès Occidental,Barcelona,170,0,Pis,Tió de Nadal
+414,Vilafranca del Penedès,Alt Penedès,Barcelona,500,0,Pis,Tió de Nadal
+415,Premià de Mar,Maresme,Barcelona,130,0,Casa,Tió de Nadal
+416,L'Hospitalet de Llobregat,Barcelonès,Barcelona,55,0,Pis,Reis Mags
+417,L'Hospitalet de Llobregat,Barcelonès,Barcelona,115,0,Pis,Tió de Nadal
+418,Barcelona,Barcelonès,Barcelona,640,0,Pis,Reis Mags
+419,Terrassa,Vallès Occidental,Barcelona,200,0,Pis,Reis Mags
+420,Sort,Pallars Sobirà,Lleida,445,0,Pis,Pare Noel
+421,Ripoll,Ripollès,Girona,420,0,Pis,Pare Noel
+422,Barcelona,Barcelonès,Barcelona,240,0,Pis,Tió de Nadal
+423,Tortosa,Baix Ebre,Tarragona,165,0,Pis,Reis Mags
+424,Banyoles,Pla de l'Estany,Girona,475,0,Casa,Reis Mags
+425,Barcelona,Barcelonès,Barcelona,95,0,Pis,Olentzero
+426,Balaguer,Noguera,Lleida,245,0,Casa,Tió de Nadal
+427,Granollers,Vallès Oriental,Barcelona,200,0,Pis,Reis Mags
+428,Santa Coloma de Farners,Selva,Girona,225,1,Casa,Reis Mags
+429,Castelldefels,Baix Llobregat,Barcelona,160,0,Casa,Reis Mags
+430,Sant Boi de Llobregat,Baix Llobregat,Barcelona,125,0,Pis,Pare Noel
+431,Cardedeu,Vallès Oriental,Barcelona,230,1,Casa,Reis Mags
+432,Terrassa,Vallès Occidental,Barcelona,360,0,Pis,Reis Mags
+433,Lleida,Segrià,Lleida,355,0,Pis,Reis Mags
+434,Terrassa,Vallès Occidental,Barcelona,395,0,Pis,Pare Noel
+435,Vilafranca del Penedès,Alt Penedès,Barcelona,235,0,Pis,Pare Noel
+436,Reus,Baix Camp,Tarragona,210,0,Pis,Tió de Nadal
+437,Lleida,Segrià,Lleida,195,0,Pis,Tió de Nadal
+438,Cardedeu,Vallès Oriental,Barcelona,390,1,Casa,Reis Mags
+439,Mataró,Maresme,Barcelona,180,0,Pis,Pare Noel
+440,Ripoll,Ripollès,Girona,220,0,Pis,Reis Mags
+441,Barcelona,Barcelonès,Barcelona,130,0,Pis,Pare Noel
+442,Puigcerdà,Cerdanya,Girona,320,0,Pis,Tió de Nadal
+443,Ripoll,Ripollès,Girona,325,0,Casa,Tió de Nadal
+444,El Vendrell,Baix Penedès,Tarragona,275,1,Casa,Tió de Nadal
+445,Cornellà de Llobregat,Baix Llobregat,Barcelona,320,0,Pis,Tió de Nadal
+446,Solsona,Solsonès,Lleida,195,0,Pis,Reis Mags
+447,Cambrils,Baix Camp,Tarragona,190,0,Casa,Tió de Nadal
+448,Sabadell,Vallès Occidental,Barcelona,175,0,Pis,Olentzero
+449,Vielha,Aran,Lleida,330,0,Casa,Tió de Nadal
+450,Granollers,Vallès Oriental,Barcelona,435,0,Casa,Pare Noel
+451,Manresa,Bages,Barcelona,135,0,Casa,Tió de Nadal
+452,Manresa,Bages,Barcelona,280,0,Pis,Tió de Nadal
+453,Olot,Garrotxa,Girona,230,0,Casa,Tió de Nadal
+454,Mataró,Maresme,Barcelona,225,0,Pis,Tió de Nadal
+455,Reus,Baix Camp,Tarragona,265,0,Pis,Reis Mags
+456,Girona,Gironès,Girona,90,0,Pis,Reis Mags
+457,Barcelona,Barcelonès,Barcelona,350,0,Pis,Reis Mags
+458,Badalona,Barcelonès,Barcelona,155,0,Pis,Tió de Nadal
+459,Figueres,Alt Empordà,Girona,275,1,Casa,Reis Mags
+460,Cervera,Segarra,Lleida,340,0,Pis,Reis Mags
+461,Granollers,Vallès Oriental,Barcelona,160,0,Pis,Pare Noel
+462,Cardedeu,Vallès Oriental,Barcelona,230,1,Casa,Olentzero
+463,Tremp,Pallars Jussà,Lleida,140,0,Pis,Tió de Nadal
+464,Móra d'Ebre,Ribera d'Ebre,Tarragona,185,0,Casa,Reis Mags
+465,Tàrrega,Urgell,Lleida,215,0,Pis,Tió de Nadal
+466,Lleida,Segrià,Lleida,350,1,Pis,Reis Mags
+467,Lleida,Segrià,Lleida,220,0,Pis,Reis Mags
+468,Salt,Gironès,Girona,165,1,Casa,Pare Noel
+469,Barcelona,Barcelonès,Barcelona,200,0,Pis,Tió de Nadal
+470,Cornellà de Llobregat,Baix Llobregat,Barcelona,265,0,Pis,Reis Mags
+471,Ripoll,Ripollès,Girona,85,0,Casa,Tió de Nadal
+472,Figueres,Alt Empordà,Girona,130,0,Casa,Pare Noel
+473,Granollers,Vallès Oriental,Barcelona,230,0,Pis,Reis Mags
+474,Manresa,Bages,Barcelona,215,0,Pis,Pare Noel
+475,Cambrils,Baix Camp,Tarragona,175,0,Pis,Reis Mags
+476,Girona,Gironès,Girona,225,0,Pis,Tió de Nadal
+477,Santa Coloma de Farners,Selva,Girona,180,0,Pis,Reis Mags
+478,Granollers,Vallès Oriental,Barcelona,325,1,Casa,Reis Mags
+479,Girona,Gironès,Girona,400,0,Pis,Reis Mags
+480,Banyoles,Pla de l'Estany,Girona,185,0,Pis,Reis Mags
+481,Manresa,Bages,Barcelona,105,0,Pis,Reis Mags
+482,Vielha,Aran,Lleida,155,0,Pis,Tió de Nadal
+483,Cardedeu,Vallès Oriental,Barcelona,155,0,Casa,Tió de Nadal
+484,Amposta,Montsià,Tarragona,250,0,Pis,Tió de Nadal
+485,Banyoles,Pla de l'Estany,Girona,170,1,Casa,Reis Mags
+486,Mataró,Maresme,Barcelona,255,0,Pis,Reis Mags
+487,Cornellà de Llobregat,Baix Llobregat,Barcelona,145,0,Pis,Tió de Nadal
+488,Barcelona,Barcelonès,Barcelona,160,1,Casa,Tió de Nadal
+489,Cornellà de Llobregat,Baix Llobregat,Barcelona,130,0,Casa,Tió de Nadal
+490,L'Hospitalet de Llobregat,Barcelonès,Barcelona,185,0,Pis,Pare Noel
+491,Barcelona,Barcelonès,Barcelona,115,0,Pis,Reis Mags
+492,Salt,Gironès,Girona,400,0,Pis,Reis Mags
+493,Girona,Gironès,Girona,150,0,Pis,Reis Mags
+494,Figueres,Alt Empordà,Girona,240,0,Casa,Tió de Nadal
+495,El Vendrell,Baix Penedès,Tarragona,105,0,Casa,Tió de Nadal
+496,Santa Coloma de Gramenet,Barcelonès,Barcelona,165,0,Pis,Tió de Nadal
+497,Barcelona,Barcelonès,Barcelona,70,0,Pis,Pare Noel
+498,Moià,Moianès,Barcelona,100,0,Casa,Tió de Nadal
+499,Manresa,Bages,Barcelona,305,0,Casa,Tió de Nadal
+500,Arenys de Mar,Maresme,Barcelona,90,0,Pis,Reis Mags
+501,Barcelona,Barcelonès,Barcelona,250,0,Pis,Reis Mags
+502,Falset,Priorat,Tarragona,320,0,Pis,Tió de Nadal
+503,Arenys de Mar,Maresme,Barcelona,235,1,Casa,Reis Mags
+504,Badalona,Barcelonès,Barcelona,370,1,Casa,Reis Mags
+505,Amposta,Montsià,Tarragona,65,0,Pis,Pare Noel
+506,Castelldefels,Baix Llobregat,Barcelona,220,0,Casa,Tió de Nadal
+507,Barcelona,Barcelonès,Barcelona,200,0,Pis,Tió de Nadal
+508,Olot,Garrotxa,Girona,205,0,Pis,Reis Mags
+509,Cornellà de Llobregat,Baix Llobregat,Barcelona,135,0,Pis,Tió de Nadal
+510,Cornellà de Llobregat,Baix Llobregat,Barcelona,85,0,Pis,Pare Noel
+511,Sabadell,Vallès Occidental,Barcelona,65,0,Pis,Reis Mags
+512,Olot,Garrotxa,Girona,235,0,Pis,Reis Mags
+513,Balaguer,Noguera,Lleida,165,0,Casa,Reis Mags
+514,La Seu d'Urgell,Alt Urgell,Lleida,205,1,Casa,Reis Mags
+515,La Seu d'Urgell,Alt Urgell,Lleida,125,0,Casa,Tió de Nadal
+516,Solsona,Solsonès,Lleida,165,0,Casa,Tió de Nadal
+517,Girona,Gironès,Girona,110,0,Pis,Reis Mags
+518,Blanes,Selva,Girona,295,0,Pis,Pare Noel
+519,Banyoles,Pla de l'Estany,Girona,150,0,Pis,Tió de Nadal
+520,Tarragona,Tarragonès,Tarragona,125,0,Casa,Tió de Nadal
+521,Barcelona,Barcelonès,Barcelona,265,0,Pis,Pare Noel
+522,Vilanova i la Geltrú,Garraf,Barcelona,180,0,Pis,Apalpador
+523,Vilafranca del Penedès,Alt Penedès,Barcelona,735,1,Casa,Tió de Nadal
+524,Sort,Pallars Sobirà,Lleida,135,0,Casa,Reis Mags
+525,Valls,Alt Camp,Tarragona,235,1,Casa,Pare Noel
+526,Premià de Mar,Maresme,Barcelona,345,1,Casa,Tió de Nadal
+527,L'Hospitalet de Llobregat,Barcelonès,Barcelona,230,0,Pis,Reis Mags
+528,Blanes,Selva,Girona,135,0,Casa,Reis Mags
+529,Tàrrega,Urgell,Lleida,115,0,Pis,Reis Mags
+530,Barcelona,Barcelonès,Barcelona,145,0,Pis,Reis Mags
+531,Reus,Baix Camp,Tarragona,210,0,Pis,Reis Mags
+532,Rubí,Vallès Occidental,Barcelona,320,1,Casa,Tió de Nadal
+533,Santa Coloma de Gramenet,Barcelonès,Barcelona,160,0,Pis,Reis Mags
+534,Salt,Gironès,Girona,140,0,Pis,Tió de Nadal
+535,Sant Cugat del Vallès,Vallès Occidental,Barcelona,325,0,Pis,Reis Mags
+536,Balaguer,Noguera,Lleida,160,0,Pis,Tió de Nadal
+537,Tremp,Pallars Jussà,Lleida,90,0,Casa,Tió de Nadal
+538,Barcelona,Barcelonès,Barcelona,135,0,Pis,Pare Noel
+539,Girona,Gironès,Girona,320,0,Pis,Reis Mags
+540,Barcelona,Barcelonès,Barcelona,555,0,Pis,Tió de Nadal
+541,Premià de Mar,Maresme,Barcelona,160,0,Pis,Pare Noel
+542,Terrassa,Vallès Occidental,Barcelona,270,0,Casa,Reis Mags
+543,Barcelona,Barcelonès,Barcelona,445,0,Pis,Reis Mags
+544,Santa Coloma de Gramenet,Barcelonès,Barcelona,185,0,Pis,Tió de Nadal
+545,Girona,Gironès,Girona,180,0,Pis,Reis Mags
+546,Blanes,Selva,Girona,220,0,Pis,Reis Mags
+547,L'Hospitalet de Llobregat,Barcelonès,Barcelona,210,0,Pis,Reis Mags
+548,Mataró,Maresme,Barcelona,280,0,Pis,Tió de Nadal
+549,Girona,Gironès,Girona,215,0,Casa,Tió de Nadal
+550,Arenys de Mar,Maresme,Barcelona,125,0,Pis,Tió de Nadal
+551,Barcelona,Barcelonès,Barcelona,420,0,Pis,Reis Mags
+552,Montblanc,Conca de Barberà,Tarragona,135,0,Casa,Reis Mags
+553,Granollers,Vallès Oriental,Barcelona,150,1,Casa,Reis Mags
+554,Vilanova i la Geltrú,Garraf,Barcelona,225,0,Pis,Pare Noel
+555,Sant Cugat del Vallès,Vallès Occidental,Barcelona,190,0,Pis,Reis Mags
+556,Gandesa,Terra Alta,Tarragona,225,0,Pis,Reis Mags
+557,Terrassa,Vallès Occidental,Barcelona,145,0,Pis,Reis Mags
+558,Tortosa,Baix Ebre,Tarragona,205,0,Pis,Pare Noel
+559,Barcelona,Barcelonès,Barcelona,75,0,Casa,Reis Mags
+560,La Seu d'Urgell,Alt Urgell,Lleida,310,0,Pis,Tió de Nadal
+561,Balaguer,Noguera,Lleida,300,1,Casa,Tió de Nadal
+562,Lleida,Segrià,Lleida,75,0,Pis,Tió de Nadal
+563,Cambrils,Baix Camp,Tarragona,90,1,Casa,Reis Mags
+564,Vic,Osona,Barcelona,160,1,Casa,Tió de Nadal
+565,Badalona,Barcelonès,Barcelona,205,0,Pis,Tió de Nadal
+566,Girona,Gironès,Girona,335,0,Pis,Pare Noel
+567,Sabadell,Vallès Occidental,Barcelona,130,0,Casa,Reis Mags
+568,Girona,Gironès,Girona,270,0,Pis,Tió de Nadal
+569,Mollerussa,Pla d'Urgell,Lleida,195,1,Casa,Reis Mags
+570,Amposta,Montsià,Tarragona,475,0,Pis,Reis Mags
+571,Castelldefels,Baix Llobregat,Barcelona,120,0,Pis,Reis Mags
+572,Granollers,Vallès Oriental,Barcelona,160,1,Casa,Reis Mags
+573,Figueres,Alt Empordà,Girona,225,0,Pis,Reis Mags
+574,Barcelona,Barcelonès,Barcelona,165,0,Pis,Tió de Nadal
+575,Vilafranca del Penedès,Alt Penedès,Barcelona,215,1,Casa,Tió de Nadal
+576,Solsona,Solsonès,Lleida,155,0,Pis,Pare Noel
+577,Barcelona,Barcelonès,Barcelona,135,0,Pis,Olentzero
+578,Sitges,Garraf,Barcelona,305,0,Casa,Pare Noel
+579,Sant Feliu de Guíxols,Baix Empordà,Girona,360,0,Pis,Tió de Nadal
+580,Mollet del Vallès,Vallès Oriental,Barcelona,380,0,Pis,Pare Noel
+581,Santa Coloma de Farners,Selva,Girona,195,0,Pis,Reis Mags
+582,Moià,Moianès,Barcelona,415,0,Casa,Reis Mags
+583,Girona,Gironès,Girona,200,0,Pis,Pare Noel
+584,Blanes,Selva,Girona,350,1,Casa,Reis Mags
+585,Girona,Gironès,Girona,190,0,Pis,Apalpador
+586,Rubí,Vallès Occidental,Barcelona,440,0,Casa,Reis Mags
+587,Cambrils,Baix Camp,Tarragona,350,1,Casa,Reis Mags
+588,Sant Boi de Llobregat,Baix Llobregat,Barcelona,425,0,Pis,Reis Mags
+589,Granollers,Vallès Oriental,Barcelona,340,0,Pis,Reis Mags
+590,Girona,Gironès,Girona,155,0,Pis,Reis Mags
+591,Mataró,Maresme,Barcelona,110,0,Pis,Tió de Nadal
+592,Lleida,Segrià,Lleida,180,0,Pis,Reis Mags
+593,Girona,Gironès,Girona,105,0,Casa,Tió de Nadal
+594,Terrassa,Vallès Occidental,Barcelona,165,0,Pis,Apalpador
+595,Igualada,Anoia,Barcelona,190,0,Casa,Reis Mags
+596,Tarragona,Tarragonès,Tarragona,185,0,Pis,Reis Mags
+597,Sant Boi de Llobregat,Baix Llobregat,Barcelona,210,0,Pis,Apalpador
+598,Sant Boi de Llobregat,Baix Llobregat,Barcelona,170,0,Pis,Tió de Nadal
+599,Sabadell,Vallès Occidental,Barcelona,180,1,Pis,Tió de Nadal
+600,Sant Boi de Llobregat,Baix Llobregat,Barcelona,155,1,Casa,Pare Noel
+601,Figueres,Alt Empordà,Girona,110,0,Casa,Tió de Nadal
+602,Ripoll,Ripollès,Girona,425,0,Pis,Pare Noel
+603,Barcelona,Barcelonès,Barcelona,110,0,Casa,Reis Mags
+604,Vic,Osona,Barcelona,230,0,Pis,Tió de Nadal
+605,Igualada,Anoia,Barcelona,305,0,Pis,Pare Noel
+606,Amposta,Montsià,Tarragona,420,0,Pis,Reis Mags
+607,Puigcerdà,Cerdanya,Girona,380,1,Casa,Pare Noel
+608,Badalona,Barcelonès,Barcelona,170,0,Pis,Reis Mags
+609,Banyoles,Pla de l'Estany,Girona,400,1,Casa,Reis Mags
+610,Olot,Garrotxa,Girona,400,0,Pis,Tió de Nadal
+611,Tortosa,Baix Ebre,Tarragona,490,1,Casa,Reis Mags
+612,Cerdanyola del Vallès,Vallès Occidental,Barcelona,160,1,Casa,Tió de Nadal
+613,Barcelona,Barcelonès,Barcelona,105,0,Pis,Tió de Nadal
+614,El Vendrell,Baix Penedès,Tarragona,340,0,Pis,Tió de Nadal
+615,Granollers,Vallès Oriental,Barcelona,265,0,Casa,Reis Mags
+616,Tortosa,Baix Ebre,Tarragona,110,0,Pis,Reis Mags
+617,Barcelona,Barcelonès,Barcelona,370,0,Pis,Reis Mags
+618,Reus,Baix Camp,Tarragona,270,0,Pis,Tió de Nadal
+619,Vilanova i la Geltrú,Garraf,Barcelona,155,0,Pis,Reis Mags
+620,Olot,Garrotxa,Girona,110,0,Pis,Reis Mags
+621,Palafrugell,Baix Empordà,Girona,345,0,Pis,Pare Noel
+622,L'Hospitalet de Llobregat,Barcelonès,Barcelona,635,0,Pis,Tió de Nadal
+623,Manlleu,Osona,Barcelona,205,1,Casa,Tió de Nadal
+624,Girona,Gironès,Girona,125,0,Pis,Reis Mags
+625,Martorell,Baix Llobregat,Barcelona,275,1,Casa,Reis Mags
+626,Rubí,Vallès Occidental,Barcelona,125,1,Casa,Reis Mags
+627,Sabadell,Vallès Occidental,Barcelona,165,0,Pis,Reis Mags
+628,Lleida,Segrià,Lleida,240,0,Pis,Pare Noel
+629,Rubí,Vallès Occidental,Barcelona,255,1,Casa,Tió de Nadal
+630,Barcelona,Barcelonès,Barcelona,100,0,Pis,Tió de Nadal
+631,Sabadell,Vallès Occidental,Barcelona,255,0,Pis,Pare Noel
+632,Amposta,Montsià,Tarragona,160,0,Pis,Reis Mags
+633,Vilanova i la Geltrú,Garraf,Barcelona,260,0,Casa,Pare Noel
+634,Terrassa,Vallès Occidental,Barcelona,170,1,Casa,Pare Noel
+635,Tàrrega,Urgell,Lleida,145,0,Pis,Pare Noel
+636,El Vendrell,Baix Penedès,Tarragona,560,0,Pis,Reis Mags
+637,Cornellà de Llobregat,Baix Llobregat,Barcelona,245,1,Casa,Tió de Nadal
+638,Cervera,Segarra,Lleida,195,0,Pis,Reis Mags
+639,El Vendrell,Baix Penedès,Tarragona,170,0,Pis,Reis Mags
+640,Manlleu,Osona,Barcelona,155,0,Casa,Pare Noel
+641,Mollet del Vallès,Vallès Oriental,Barcelona,170,1,Casa,Reis Mags
+642,Arenys de Mar,Maresme,Barcelona,135,0,Pis,Tió de Nadal
+643,Barcelona,Barcelonès,Barcelona,350,0,Pis,Reis Mags
+644,Vilafranca del Penedès,Alt Penedès,Barcelona,325,0,Pis,Reis Mags
+645,Barcelona,Barcelonès,Barcelona,225,0,Pis,Reis Mags
+646,Berga,Berguedà,Barcelona,185,0,Pis,Tió de Nadal
+647,Cambrils,Baix Camp,Tarragona,170,1,Pis,Reis Mags
+648,Barcelona,Barcelonès,Barcelona,350,1,Casa,Tió de Nadal
+649,El Vendrell,Baix Penedès,Tarragona,590,1,Casa,Tió de Nadal
+650,El Pont de Suert,Alta Ribagorça,Lleida,285,0,Casa,Apalpador
+651,Terrassa,Vallès Occidental,Barcelona,820,0,Pis,Tió de Nadal
+652,Mataró,Maresme,Barcelona,125,1,Casa,Reis Mags
+653,Terrassa,Vallès Occidental,Barcelona,215,0,Pis,Pare Noel
+654,Martorell,Baix Llobregat,Barcelona,95,0,Pis,Pare Noel
+655,Tarragona,Tarragonès,Tarragona,200,1,Pis,Pare Noel
+656,Manresa,Bages,Barcelona,245,0,Pis,Tió de Nadal
+657,Girona,Gironès,Girona,245,0,Pis,Reis Mags
+658,Lleida,Segrià,Lleida,330,0,Pis,Pare Noel
+659,Banyoles,Pla de l'Estany,Girona,240,0,Casa,Tió de Nadal
+660,Vilafranca del Penedès,Alt Penedès,Barcelona,160,1,Casa,Tió de Nadal
+661,Barcelona,Barcelonès,Barcelona,95,0,Pis,Tió de Nadal
+662,Banyoles,Pla de l'Estany,Girona,405,0,Pis,Reis Mags
+663,Barcelona,Barcelonès,Barcelona,135,1,Pis,Tió de Nadal
+664,L'Hospitalet de Llobregat,Barcelonès,Barcelona,120,0,Pis,Tió de Nadal
+665,Barcelona,Barcelonès,Barcelona,360,0,Pis,Tió de Nadal
+666,Prats de Lluçanès,Lluçanès,Barcelona,385,0,Casa,Reis Mags
+667,Manresa,Bages,Barcelona,115,0,Pis,Tió de Nadal
+668,Salou,Tarragonès,Tarragona,340,0,Casa,Pare Noel
+669,Tortosa,Baix Ebre,Tarragona,275,0,Pis,Reis Mags
+670,Cardedeu,Vallès Oriental,Barcelona,115,0,Pis,Reis Mags
+671,Badalona,Barcelonès,Barcelona,290,0,Pis,Reis Mags
+672,Castelldefels,Baix Llobregat,Barcelona,270,0,Pis,Tió de Nadal
+673,Balaguer,Noguera,Lleida,150,0,Pis,Pare Noel
+674,Vilafranca del Penedès,Alt Penedès,Barcelona,620,0,Pis,Reis Mags
+675,Rubí,Vallès Occidental,Barcelona,55,0,Pis,Reis Mags
+676,La Seu d'Urgell,Alt Urgell,Lleida,290,0,Pis,Apalpador
+677,Ripoll,Ripollès,Girona,235,0,Pis,Reis Mags
+678,Badalona,Barcelonès,Barcelona,270,0,Pis,Pare Noel
+679,Cornellà de Llobregat,Baix Llobregat,Barcelona,395,1,Casa,Reis Mags
+680,Granollers,Vallès Oriental,Barcelona,275,0,Pis,Reis Mags
+681,Tarragona,Tarragonès,Tarragona,205,1,Pis,Tió de Nadal
+682,Sabadell,Vallès Occidental,Barcelona,360,0,Pis,Pare Noel
+683,Cornellà de Llobregat,Baix Llobregat,Barcelona,235,0,Pis,Reis Mags
+684,Martorell,Baix Llobregat,Barcelona,140,0,Pis,Tió de Nadal
+685,Terrassa,Vallès Occidental,Barcelona,65,0,Pis,Reis Mags
+686,Terrassa,Vallès Occidental,Barcelona,610,0,Pis,Reis Mags
+687,Olot,Garrotxa,Girona,240,0,Pis,Reis Mags
+688,Valls,Alt Camp,Tarragona,135,0,Pis,Tió de Nadal
+689,Roses,Alt Empordà,Girona,250,0,Pis,Tió de Nadal
+690,Valls,Alt Camp,Tarragona,130,1,Casa,Reis Mags
+691,L'Hospitalet de Llobregat,Barcelonès,Barcelona,180,0,Pis,Reis Mags
+692,L'Hospitalet de Llobregat,Barcelonès,Barcelona,205,0,Pis,Tió de Nadal
+693,Sabadell,Vallès Occidental,Barcelona,160,0,Pis,Tió de Nadal
+694,Tortosa,Baix Ebre,Tarragona,460,0,Pis,Reis Mags
+695,Gandesa,Terra Alta,Tarragona,160,1,Casa,Tió de Nadal
+696,Berga,Berguedà,Barcelona,160,0,Pis,Tió de Nadal
+697,Reus,Baix Camp,Tarragona,565,0,Pis,Reis Mags
+698,Girona,Gironès,Girona,150,0,Casa,Tió de Nadal
+699,Sant Cugat del Vallès,Vallès Occidental,Barcelona,230,0,Pis,Reis Mags
+700,Sitges,Garraf,Barcelona,395,0,Casa,Pare Noel
+701,Rubí,Vallès Occidental,Barcelona,155,0,Casa,Tió de Nadal
+702,Barcelona,Barcelonès,Barcelona,115,0,Pis,Reis Mags
+703,Badalona,Barcelonès,Barcelona,510,0,Pis,Reis Mags
+704,Valls,Alt Camp,Tarragona,350,0,Casa,Tió de Nadal
+705,El Vendrell,Baix Penedès,Tarragona,230,0,Pis,Pare Noel
+706,Reus,Baix Camp,Tarragona,200,0,Pis,Reis Mags
+707,Girona,Gironès,Girona,175,0,Pis,Pare Noel
+708,Salt,Gironès,Girona,745,1,Casa,Tió de Nadal
+709,Terrassa,Vallès Occidental,Barcelona,280,0,Pis,Pare Noel
+710,Girona,Gironès,Girona,220,0,Casa,Reis Mags
+711,Cerdanyola del Vallès,Vallès Occidental,Barcelona,165,0,Casa,Reis Mags
+712,Berga,Berguedà,Barcelona,280,0,Pis,Tió de Nadal
+713,Terrassa,Vallès Occidental,Barcelona,710,1,Casa,Tió de Nadal
+714,Mataró,Maresme,Barcelona,145,0,Casa,Reis Mags
+715,Roses,Alt Empordà,Girona,490,0,Pis,Reis Mags
+716,Barcelona,Barcelonès,Barcelona,85,0,Pis,Reis Mags
+717,Cerdanyola del Vallès,Vallès Occidental,Barcelona,550,0,Pis,Pare Noel
+718,Granollers,Vallès Oriental,Barcelona,115,1,Casa,Reis Mags
+719,El Vendrell,Baix Penedès,Tarragona,75,0,Pis,Reis Mags
+720,Lleida,Segrià,Lleida,285,0,Casa,Reis Mags
+721,Mollet del Vallès,Vallès Oriental,Barcelona,90,0,Pis,Pare Noel
+722,Barcelona,Barcelonès,Barcelona,170,0,Pis,Reis Mags
+723,Mataró,Maresme,Barcelona,345,0,Casa,Tió de Nadal
+724,Mollet del Vallès,Vallès Oriental,Barcelona,370,0,Pis,Tió de Nadal
+725,Cambrils,Baix Camp,Tarragona,600,1,Casa,Reis Mags
+726,Barcelona,Barcelonès,Barcelona,250,0,Pis,Reis Mags
+727,Vilafranca del Penedès,Alt Penedès,Barcelona,210,0,Pis,Tió de Nadal
+728,Barcelona,Barcelonès,Barcelona,160,0,Pis,Reis Mags
+729,Móra d'Ebre,Ribera d'Ebre,Tarragona,165,0,Pis,Apalpador
+730,Mataró,Maresme,Barcelona,215,0,Casa,Reis Mags
+731,Balaguer,Noguera,Lleida,125,1,Pis,Tió de Nadal
+732,Manresa,Bages,Barcelona,225,0,Casa,Reis Mags
+733,Sant Cugat del Vallès,Vallès Occidental,Barcelona,370,0,Pis,Reis Mags
+734,Amposta,Montsià,Tarragona,410,0,Pis,Reis Mags
+735,Barcelona,Barcelonès,Barcelona,340,0,Pis,Pare Noel
+736,Girona,Gironès,Girona,135,0,Pis,Tió de Nadal
+737,Barcelona,Barcelonès,Barcelona,80,0,Pis,Reis Mags
+738,Prats de Lluçanès,Lluçanès,Barcelona,390,0,Casa,Reis Mags
+739,Badalona,Barcelonès,Barcelona,150,1,Casa,Tió de Nadal
+740,Palafrugell,Baix Empordà,Girona,345,0,Pis,Reis Mags
+741,Barcelona,Barcelonès,Barcelona,200,1,Casa,Tió de Nadal
+742,Falset,Priorat,Tarragona,235,0,Casa,Tió de Nadal
+743,Sant Feliu de Guíxols,Baix Empordà,Girona,285,0,Pis,Reis Mags
+744,Tarragona,Tarragonès,Tarragona,230,0,Pis,Tió de Nadal
+745,Vilanova i la Geltrú,Garraf,Barcelona,285,0,Pis,Reis Mags
+746,Salt,Gironès,Girona,410,1,Casa,Pare Noel
+747,Les Borges Blanques,Garrigues,Lleida,220,0,Pis,Reis Mags
+748,Barcelona,Barcelonès,Barcelona,215,0,Pis,Tió de Nadal
+749,Terrassa,Vallès Occidental,Barcelona,245,0,Pis,Reis Mags
+750,Mataró,Maresme,Barcelona,195,0,Pis,Reis Mags
+751,Roses,Alt Empordà,Girona,145,0,Pis,Pare Noel
+752,Girona,Gironès,Girona,720,1,Pis,Reis Mags
+753,El Pont de Suert,Alta Ribagorça,Lleida,165,0,Pis,Reis Mags
+754,Berga,Berguedà,Barcelona,150,1,Casa,Reis Mags
+755,Solsona,Solsonès,Lleida,310,0,Pis,Reis Mags
+756,Sant Cugat del Vallès,Vallès Occidental,Barcelona,125,0,Casa,Reis Mags
+757,Manlleu,Osona,Barcelona,310,0,Pis,Reis Mags
+758,Sant Cugat del Vallès,Vallès Occidental,Barcelona,150,1,Pis,Reis Mags
+759,Mollet del Vallès,Vallès Oriental,Barcelona,90,1,Casa,Tió de Nadal
+760,Arenys de Mar,Maresme,Barcelona,170,0,Pis,Reis Mags
+761,Reus,Baix Camp,Tarragona,325,0,Pis,Tió de Nadal
+762,Martorell,Baix Llobregat,Barcelona,415,0,Pis,Tió de Nadal
+763,Berga,Berguedà,Barcelona,120,0,Pis,Olentzero
+764,Barcelona,Barcelonès,Barcelona,180,0,Casa,Reis Mags
+765,Sitges,Garraf,Barcelona,195,0,Casa,Tió de Nadal
+766,Girona,Gironès,Girona,320,0,Pis,Pare Noel
+767,La Seu d'Urgell,Alt Urgell,Lleida,280,0,Casa,Reis Mags
+768,Banyoles,Pla de l'Estany,Girona,225,1,Casa,Reis Mags
+769,Barcelona,Barcelonès,Barcelona,560,0,Pis,Tió de Nadal
+770,Cerdanyola del Vallès,Vallès Occidental,Barcelona,255,1,Casa,Pare Noel
+771,Igualada,Anoia,Barcelona,280,0,Pis,Tió de Nadal
+772,Sitges,Garraf,Barcelona,365,0,Casa,Reis Mags
+773,Lleida,Segrià,Lleida,325,0,Pis,Reis Mags
+774,Cornellà de Llobregat,Baix Llobregat,Barcelona,140,0,Casa,Pare Noel
+775,Vic,Osona,Barcelona,100,1,Pis,Pare Noel
+776,Figueres,Alt Empordà,Girona,210,0,Pis,Pare Noel
+777,Sant Feliu de Guíxols,Baix Empordà,Girona,320,0,Pis,Tió de Nadal
+778,Barcelona,Barcelonès,Barcelona,200,0,Pis,Reis Mags
+779,Berga,Berguedà,Barcelona,110,0,Casa,Tió de Nadal
+780,El Vendrell,Baix Penedès,Tarragona,395,0,Pis,Tió de Nadal
+781,El Vendrell,Baix Penedès,Tarragona,175,0,Casa,Tió de Nadal
+782,Granollers,Vallès Oriental,Barcelona,190,0,Pis,Reis Mags
+783,Girona,Gironès,Girona,180,0,Pis,Tió de Nadal
+784,Reus,Baix Camp,Tarragona,170,0,Pis,Tió de Nadal
+785,Barcelona,Barcelonès,Barcelona,160,0,Pis,Tió de Nadal
+786,Salt,Gironès,Girona,185,1,Casa,Tió de Nadal
+787,Manlleu,Osona,Barcelona,100,0,Casa,Pare Noel
+788,Lleida,Segrià,Lleida,295,0,Pis,Reis Mags
+789,Vic,Osona,Barcelona,610,0,Pis,Tió de Nadal
+790,Rubí,Vallès Occidental,Barcelona,120,0,Pis,Tió de Nadal
+791,Barcelona,Barcelonès,Barcelona,190,0,Pis,Tió de Nadal
+792,Sabadell,Vallès Occidental,Barcelona,215,0,Casa,Reis Mags
+793,Castelldefels,Baix Llobregat,Barcelona,220,0,Casa,Tió de Nadal
+794,Cardedeu,Vallès Oriental,Barcelona,225,0,Pis,Tió de Nadal
+795,Mataró,Maresme,Barcelona,120,0,Pis,Reis Mags
+796,Cornellà de Llobregat,Baix Llobregat,Barcelona,290,0,Pis,Pare Noel
+797,Terrassa,Vallès Occidental,Barcelona,255,0,Pis,Pare Noel
+798,Manresa,Bages,Barcelona,70,0,Casa,Tió de Nadal
+799,Arenys de Mar,Maresme,Barcelona,85,0,Casa,Tió de Nadal
+800,Roses,Alt Empordà,Girona,205,0,Pis,Pare Noel
+801,Rubí,Vallès Occidental,Barcelona,160,0,Casa,Reis Mags
+802,Barcelona,Barcelonès,Barcelona,165,1,Casa,Pare Noel
+803,Manresa,Bages,Barcelona,325,0,Casa,Reis Mags
+804,Manresa,Bages,Barcelona,155,0,Pis,Pare Noel
+805,Barcelona,Barcelonès,Barcelona,205,0,Pis,Pare Noel
+806,Sitges,Garraf,Barcelona,180,0,Pis,Reis Mags
+807,Barcelona,Barcelonès,Barcelona,245,0,Pis,Reis Mags
+808,Barcelona,Barcelonès,Barcelona,180,0,Pis,Reis Mags
+809,Barcelona,Barcelonès,Barcelona,195,0,Pis,Tió de Nadal
+810,Santa Coloma de Farners,Selva,Girona,160,1,Casa,Pare Noel
+811,Granollers,Vallès Oriental,Barcelona,365,0,Casa,Reis Mags
+812,Santa Coloma de Gramenet,Barcelonès,Barcelona,75,0,Pis,Reis Mags
+813,Barcelona,Barcelonès,Barcelona,135,0,Pis,Reis Mags
+814,Terrassa,Vallès Occidental,Barcelona,210,0,Pis,Apalpador
+815,El Vendrell,Baix Penedès,Tarragona,290,0,Pis,Tió de Nadal
+816,Manlleu,Osona,Barcelona,215,0,Pis,Reis Mags
+817,Mataró,Maresme,Barcelona,165,1,Casa,Reis Mags
+818,Cornellà de Llobregat,Baix Llobregat,Barcelona,165,0,Pis,Tió de Nadal
+819,El Pont de Suert,Alta Ribagorça,Lleida,140,0,Casa,Reis Mags
+820,Barcelona,Barcelonès,Barcelona,100,0,Pis,Reis Mags
+821,Sant Feliu de Guíxols,Baix Empordà,Girona,210,0,Pis,Tió de Nadal
+822,Vielha,Aran,Lleida,445,1,Casa,Reis Mags
+823,L'Hospitalet de Llobregat,Barcelonès,Barcelona,385,0,Pis,Tió de Nadal
+824,L'Hospitalet de Llobregat,Barcelonès,Barcelona,380,0,Pis,Tió de Nadal
+825,El Vendrell,Baix Penedès,Tarragona,95,0,Casa,Reis Mags
+826,Lleida,Segrià,Lleida,195,1,Casa,Reis Mags
+827,Manresa,Bages,Barcelona,190,0,Pis,Tió de Nadal
+828,Sant Cugat del Vallès,Vallès Occidental,Barcelona,285,0,Pis,Pare Noel
+829,Tarragona,Tarragonès,Tarragona,240,0,Pis,Reis Mags
+830,El Vendrell,Baix Penedès,Tarragona,190,0,Pis,Pare Noel
+831,Girona,Gironès,Girona,210,0,Pis,Pare Noel
+832,Balaguer,Noguera,Lleida,455,0,Casa,Tió de Nadal
+833,Mollet del Vallès,Vallès Oriental,Barcelona,440,0,Pis,Reis Mags
+834,Santa Coloma de Gramenet,Barcelonès,Barcelona,75,0,Pis,Reis Mags
+835,Rubí,Vallès Occidental,Barcelona,230,0,Pis,Reis Mags
+836,Les Borges Blanques,Garrigues,Lleida,180,0,Pis,Reis Mags
+837,Arenys de Mar,Maresme,Barcelona,640,0,Pis,Reis Mags
+838,Terrassa,Vallès Occidental,Barcelona,240,0,Casa,Reis Mags
+839,Berga,Berguedà,Barcelona,175,0,Casa,Tió de Nadal
+840,Mollet del Vallès,Vallès Oriental,Barcelona,520,0,Pis,Reis Mags
+841,Manresa,Bages,Barcelona,455,1,Casa,Reis Mags
+842,Girona,Gironès,Girona,170,0,Pis,Tió de Nadal
+843,La Seu d'Urgell,Alt Urgell,Lleida,245,0,Casa,Reis Mags
+844,Cornellà de Llobregat,Baix Llobregat,Barcelona,235,0,Casa,Reis Mags
+845,Terrassa,Vallès Occidental,Barcelona,160,0,Pis,Reis Mags
+846,Mataró,Maresme,Barcelona,305,1,Casa,Reis Mags
+847,Olot,Garrotxa,Girona,110,1,Casa,Reis Mags
+848,Cornellà de Llobregat,Baix Llobregat,Barcelona,125,0,Pis,Reis Mags
+849,Barcelona,Barcelonès,Barcelona,245,0,Pis,Pare Noel
+850,Salt,Gironès,Girona,400,0,Pis,Reis Mags
+851,Figueres,Alt Empordà,Girona,240,0,Casa,Reis Mags
+852,Olot,Garrotxa,Girona,280,0,Pis,Tió de Nadal
+853,Palafrugell,Baix Empordà,Girona,180,0,Pis,Tió de Nadal
+854,Martorell,Baix Llobregat,Barcelona,100,0,Pis,Pare Noel
+855,Granollers,Vallès Oriental,Barcelona,205,0,Pis,Reis Mags
+856,Girona,Gironès,Girona,175,0,Pis,Reis Mags
+857,Badalona,Barcelonès,Barcelona,190,0,Pis,Reis Mags
+858,Santa Coloma de Gramenet,Barcelonès,Barcelona,165,0,Pis,Reis Mags
+859,Rubí,Vallès Occidental,Barcelona,225,0,Pis,Reis Mags
+860,Tortosa,Baix Ebre,Tarragona,145,0,Pis,Reis Mags
+861,Premià de Mar,Maresme,Barcelona,75,0,Pis,Pare Noel
+862,El Vendrell,Baix Penedès,Tarragona,250,0,Pis,Tió de Nadal
+863,Sant Boi de Llobregat,Baix Llobregat,Barcelona,215,0,Casa,Tió de Nadal
+864,Granollers,Vallès Oriental,Barcelona,255,0,Pis,Reis Mags
+865,Mataró,Maresme,Barcelona,280,0,Pis,Tió de Nadal
+866,Sant Boi de Llobregat,Baix Llobregat,Barcelona,260,0,Casa,Reis Mags
+867,Lleida,Segrià,Lleida,120,0,Pis,Tió de Nadal
+868,Barcelona,Barcelonès,Barcelona,295,0,Pis,Pare Noel
+869,Sitges,Garraf,Barcelona,215,1,Casa,Reis Mags
+870,Terrassa,Vallès Occidental,Barcelona,260,0,Pis,Reis Mags
+871,Solsona,Solsonès,Lleida,115,0,Casa,Reis Mags
+872,Mataró,Maresme,Barcelona,235,0,Casa,Tió de Nadal
+873,Terrassa,Vallès Occidental,Barcelona,190,0,Casa,Reis Mags
+874,El Vendrell,Baix Penedès,Tarragona,275,0,Casa,Reis Mags
+875,Barcelona,Barcelonès,Barcelona,195,0,Pis,Reis Mags
+876,Castelldefels,Baix Llobregat,Barcelona,105,0,Pis,Tió de Nadal
+877,Les Borges Blanques,Garrigues,Lleida,195,0,Pis,Reis Mags
+878,Badalona,Barcelonès,Barcelona,165,0,Pis,Tió de Nadal
+879,El Vendrell,Baix Penedès,Tarragona,465,0,Casa,Pare Noel
+880,Olot,Garrotxa,Girona,245,0,Casa,Tió de Nadal
+881,Vic,Osona,Barcelona,390,0,Casa,Tió de Nadal
+882,Tortosa,Baix Ebre,Tarragona,440,1,Casa,Tió de Nadal
+883,El Vendrell,Baix Penedès,Tarragona,235,1,Casa,Reis Mags
+884,Sant Boi de Llobregat,Baix Llobregat,Barcelona,255,1,Casa,Reis Mags
+885,Sant Boi de Llobregat,Baix Llobregat,Barcelona,140,0,Pis,Tió de Nadal
+886,Barcelona,Barcelonès,Barcelona,85,0,Pis,Pare Noel
+887,Terrassa,Vallès Occidental,Barcelona,115,0,Pis,Tió de Nadal
+888,Tortosa,Baix Ebre,Tarragona,265,0,Casa,Pare Noel
+889,Badalona,Barcelonès,Barcelona,185,0,Pis,Reis Mags
+890,Rubí,Vallès Occidental,Barcelona,260,1,Casa,Reis Mags
+891,Prats de Lluçanès,Lluçanès,Barcelona,365,1,Casa,Reis Mags
+892,Barcelona,Barcelonès,Barcelona,140,0,Pis,Reis Mags
+893,L'Hospitalet de Llobregat,Barcelonès,Barcelona,110,0,Pis,Reis Mags
+894,Terrassa,Vallès Occidental,Barcelona,140,0,Pis,Tió de Nadal
+895,Gandesa,Terra Alta,Tarragona,275,0,Pis,Amic invisible
+896,Lleida,Segrià,Lleida,270,1,Casa,Tió de Nadal
+897,El Vendrell,Baix Penedès,Tarragona,270,0,Casa,Tió de Nadal
+898,Barcelona,Barcelonès,Barcelona,165,0,Pis,Reis Mags
+899,Mollet del Vallès,Vallès Oriental,Barcelona,135,1,Casa,Tió de Nadal
+900,Tarragona,Tarragonès,Tarragona,190,0,Pis,Reis Mags
+901,Olot,Garrotxa,Girona,110,0,Pis,Reis Mags
+902,Badalona,Barcelonès,Barcelona,180,1,Casa,Reis Mags
+903,Premià de Mar,Maresme,Barcelona,425,0,Casa,Tió de Nadal
+904,Puigcerdà,Cerdanya,Girona,250,1,Casa,Pare Noel
+905,Mataró,Maresme,Barcelona,200,0,Pis,Reis Mags
+906,Gandesa,Terra Alta,Tarragona,540,1,Casa,Tió de Nadal
+907,Mollet del Vallès,Vallès Oriental,Barcelona,115,0,Casa,Tió de Nadal
+908,Vilanova i la Geltrú,Garraf,Barcelona,195,0,Pis,Reis Mags
+909,Barcelona,Barcelonès,Barcelona,175,1,Pis,Tió de Nadal
+910,Olot,Garrotxa,Girona,365,0,Pis,Reis Mags
+911,Salou,Tarragonès,Tarragona,210,0,Casa,Reis Mags
+912,Vilafranca del Penedès,Alt Penedès,Barcelona,345,0,Pis,Pare Noel
+913,Salou,Tarragonès,Tarragona,100,0,Pis,Reis Mags
+914,Rubí,Vallès Occidental,Barcelona,510,0,Pis,Reis Mags
+915,La Seu d'Urgell,Alt Urgell,Lleida,235,0,Pis,Reis Mags
+916,Berga,Berguedà,Barcelona,180,1,Casa,Tió de Nadal
+917,Tarragona,Tarragonès,Tarragona,75,0,Pis,Reis Mags
+918,Cerdanyola del Vallès,Vallès Occidental,Barcelona,130,0,Casa,Tió de Nadal
+919,Vilanova i la Geltrú,Garraf,Barcelona,395,0,Pis,Pare Noel
+920,Badalona,Barcelonès,Barcelona,430,0,Pis,Reis Mags
+921,Lleida,Segrià,Lleida,585,0,Pis,Tió de Nadal
+922,Girona,Gironès,Girona,135,0,Pis,Tió de Nadal
+923,Sant Boi de Llobregat,Baix Llobregat,Barcelona,95,0,Casa,Reis Mags
+924,Cambrils,Baix Camp,Tarragona,235,0,Pis,Reis Mags
+925,Igualada,Anoia,Barcelona,120,0,Pis,Reis Mags
+926,Badalona,Barcelonès,Barcelona,375,0,Pis,Reis Mags
+927,Tarragona,Tarragonès,Tarragona,265,1,Casa,Reis Mags
+928,Mollerussa,Pla d'Urgell,Lleida,235,0,Pis,Tió de Nadal
+929,Figueres,Alt Empordà,Girona,130,0,Pis,Reis Mags
+930,Olot,Garrotxa,Girona,195,0,Casa,Reis Mags
+931,Tarragona,Tarragonès,Tarragona,140,0,Pis,Tió de Nadal
+932,Salt,Gironès,Girona,200,0,Pis,Pare Noel
+933,Barcelona,Barcelonès,Barcelona,210,0,Casa,Reis Mags
+934,Rubí,Vallès Occidental,Barcelona,220,0,Casa,Reis Mags
+935,Girona,Gironès,Girona,265,0,Pis,Tió de Nadal
+936,Terrassa,Vallès Occidental,Barcelona,155,0,Pis,Tió de Nadal
+937,Cambrils,Baix Camp,Tarragona,120,0,Casa,Reis Mags
+938,Vilafranca del Penedès,Alt Penedès,Barcelona,330,1,Casa,Tió de Nadal
+939,Valls,Alt Camp,Tarragona,365,0,Casa,Amic invisible
+940,La Seu d'Urgell,Alt Urgell,Lleida,205,0,Pis,Reis Mags
+941,L'Hospitalet de Llobregat,Barcelonès,Barcelona,275,1,Casa,Reis Mags
+942,Castelldefels,Baix Llobregat,Barcelona,130,0,Pis,Pare Noel
+943,Les Borges Blanques,Garrigues,Lleida,290,0,Pis,Tió de Nadal
+944,Sant Feliu de Guíxols,Baix Empordà,Girona,150,0,Pis,Tió de Nadal
+945,Tortosa,Baix Ebre,Tarragona,400,0,Pis,Reis Mags
+946,Balaguer,Noguera,Lleida,120,0,Pis,Pare Noel
+947,Tortosa,Baix Ebre,Tarragona,135,0,Pis,Tió de Nadal
+948,Tortosa,Baix Ebre,Tarragona,110,1,Casa,Tió de Nadal
+949,Barcelona,Barcelonès,Barcelona,305,0,Pis,Tió de Nadal
+950,Castelldefels,Baix Llobregat,Barcelona,370,0,Casa,Reis Mags
+951,Girona,Gironès,Girona,320,1,Casa,Olentzero
+952,Terrassa,Vallès Occidental,Barcelona,90,0,Pis,Tió de Nadal
+953,Girona,Gironès,Girona,350,1,Pis,Reis Mags
+954,Sabadell,Vallès Occidental,Barcelona,130,0,Pis,Reis Mags
+955,Barcelona,Barcelonès,Barcelona,150,0,Pis,Pare Noel
+956,Granollers,Vallès Oriental,Barcelona,105,1,Casa,Tió de Nadal
+957,Salt,Gironès,Girona,230,1,Casa,Pare Noel
+958,Tarragona,Tarragonès,Tarragona,145,0,Casa,Tió de Nadal
+959,L'Hospitalet de Llobregat,Barcelonès,Barcelona,150,0,Pis,Tió de Nadal
+960,Figueres,Alt Empordà,Girona,310,0,Casa,Tió de Nadal
+961,Premià de Mar,Maresme,Barcelona,225,0,Pis,Tió de Nadal
+962,Igualada,Anoia,Barcelona,350,1,Casa,Reis Mags
+963,Granollers,Vallès Oriental,Barcelona,585,1,Casa,Tió de Nadal
+964,Reus,Baix Camp,Tarragona,395,0,Pis,Pare Noel
+965,Blanes,Selva,Girona,330,0,Casa,Reis Mags
+966,Ripoll,Ripollès,Girona,140,0,Pis,Reis Mags
+967,Olot,Garrotxa,Girona,115,0,Pis,Reis Mags
+968,Barcelona,Barcelonès,Barcelona,745,0,Pis,Reis Mags
+969,Sabadell,Vallès Occidental,Barcelona,175,0,Casa,Tió de Nadal
+970,Terrassa,Vallès Occidental,Barcelona,395,0,Pis,Pare Noel
+971,Barcelona,Barcelonès,Barcelona,125,0,Pis,Reis Mags
+972,Ripoll,Ripollès,Girona,185,1,Casa,Reis Mags
+973,Manresa,Bages,Barcelona,345,0,Casa,Tió de Nadal
+974,Amposta,Montsià,Tarragona,105,0,Casa,Tió de Nadal
+975,Sabadell,Vallès Occidental,Barcelona,215,0,Pis,Reis Mags
+976,L'Hospitalet de Llobregat,Barcelonès,Barcelona,215,0,Pis,Reis Mags
+977,Tàrrega,Urgell,Lleida,105,0,Pis,Apalpador
+978,Barcelona,Barcelonès,Barcelona,290,0,Pis,Pare Noel
+979,Igualada,Anoia,Barcelona,170,1,Casa,Tió de Nadal
+980,Badalona,Barcelonès,Barcelona,190,1,Casa,Tió de Nadal
+981,Barcelona,Barcelonès,Barcelona,270,0,Pis,Reis Mags
+982,Cambrils,Baix Camp,Tarragona,290,0,Pis,Reis Mags
+983,Balaguer,Noguera,Lleida,190,0,Casa,Tió de Nadal
+984,Vilafranca del Penedès,Alt Penedès,Barcelona,165,0,Pis,Pare Noel
+985,Sabadell,Vallès Occidental,Barcelona,115,0,Pis,Reis Mags
+986,Reus,Baix Camp,Tarragona,465,0,Pis,Reis Mags
+987,Sabadell,Vallès Occidental,Barcelona,320,0,Pis,Tió de Nadal
+988,Terrassa,Vallès Occidental,Barcelona,110,0,Pis,Tió de Nadal
+989,Sant Cugat del Vallès,Vallès Occidental,Barcelona,165,0,Pis,Reis Mags
+990,Barcelona,Barcelonès,Barcelona,270,0,Pis,Reis Mags
+991,Barcelona,Barcelonès,Barcelona,350,0,Pis,Reis Mags
+992,Igualada,Anoia,Barcelona,150,0,Pis,Tió de Nadal
+993,Moià,Moianès,Barcelona,170,0,Pis,Reis Mags
+994,Tàrrega,Urgell,Lleida,140,0,Pis,Reis Mags
+995,Lleida,Segrià,Lleida,290,0,Pis,Tió de Nadal
+996,Mataró,Maresme,Barcelona,300,1,Casa,Tió de Nadal
+997,Girona,Gironès,Girona,500,0,Pis,Pare Noel
+998,Roses,Alt Empordà,Girona,135,1,Casa,Tió de Nadal
+999,Barcelona,Barcelonès,Barcelona,120,1,Pis,Tió de Nadal
+1000,Tortosa,Baix Ebre,Tarragona,320,0,Pis,Reis Mags
+1001,Igualada,Anoia,Barcelona,115,0,Pis,Tió de Nadal
+1002,Terrassa,Vallès Occidental,Barcelona,260,0,Pis,Reis Mags
+1003,Barcelona,Barcelonès,Barcelona,415,0,Pis,Reis Mags
+1004,Vic,Osona,Barcelona,185,0,Pis,Tió de Nadal
+1005,Terrassa,Vallès Occidental,Barcelona,165,0,Casa,Tió de Nadal
+1006,El Vendrell,Baix Penedès,Tarragona,155,0,Pis,Reis Mags
+1007,Badalona,Barcelonès,Barcelona,105,0,Pis,Tió de Nadal
+1008,Valls,Alt Camp,Tarragona,150,1,Casa,Pare Noel
+1009,Prats de Lluçanès,Lluçanès,Barcelona,170,0,Pis,Tió de Nadal
+1010,Barcelona,Barcelonès,Barcelona,145,0,Pis,Reis Mags
+1011,Salou,Tarragonès,Tarragona,350,0,Pis,Reis Mags
+1012,El Vendrell,Baix Penedès,Tarragona,230,0,Pis,Reis Mags
+1013,Mataró,Maresme,Barcelona,205,0,Casa,Pare Noel
+1014,L'Hospitalet de Llobregat,Barcelonès,Barcelona,305,0,Pis,Tió de Nadal
+1015,Vic,Osona,Barcelona,420,0,Casa,Tió de Nadal
+1016,Premià de Mar,Maresme,Barcelona,105,1,Casa,Reis Mags
+1017,Tremp,Pallars Jussà,Lleida,440,0,Pis,Tió de Nadal
+1018,Mollet del Vallès,Vallès Oriental,Barcelona,360,1,Casa,Reis Mags
+1019,Valls,Alt Camp,Tarragona,80,0,Pis,Reis Mags
+1020,Barcelona,Barcelonès,Barcelona,220,0,Pis,Reis Mags
+1021,Lleida,Segrià,Lleida,365,1,Pis,Reis Mags
+1022,Vilafranca del Penedès,Alt Penedès,Barcelona,535,1,Casa,Reis Mags
+1023,Barcelona,Barcelonès,Barcelona,460,0,Pis,Reis Mags
+1024,Barcelona,Barcelonès,Barcelona,240,0,Pis,Reis Mags
+1025,Sant Boi de Llobregat,Baix Llobregat,Barcelona,115,1,Casa,Tió de Nadal
+1026,Cardedeu,Vallès Oriental,Barcelona,210,1,Casa,Tió de Nadal
+1027,Igualada,Anoia,Barcelona,100,0,Casa,Reis Mags
+1028,Lleida,Segrià,Lleida,220,0,Pis,Pare Noel
+1029,Igualada,Anoia,Barcelona,290,0,Pis,Tió de Nadal
+1030,Mollerussa,Pla d'Urgell,Lleida,340,0,Casa,Reis Mags
+1031,Olot,Garrotxa,Girona,440,0,Pis,Reis Mags
+1032,Terrassa,Vallès Occidental,Barcelona,120,0,Pis,Reis Mags
+1033,Santa Coloma de Farners,Selva,Girona,275,0,Pis,Reis Mags
+1034,Reus,Baix Camp,Tarragona,155,0,Pis,Pare Noel
+1035,Tarragona,Tarragonès,Tarragona,170,0,Pis,Tió de Nadal
+1036,Girona,Gironès,Girona,450,0,Pis,Tió de Nadal
+1037,Sort,Pallars Sobirà,Lleida,160,0,Pis,Pare Noel
+1038,Lleida,Segrià,Lleida,210,0,Pis,Tió de Nadal
+1039,Barcelona,Barcelonès,Barcelona,340,0,Pis,Tió de Nadal
+1040,Sitges,Garraf,Barcelona,165,0,Pis,Tió de Nadal
+1041,Vilanova i la Geltrú,Garraf,Barcelona,250,0,Pis,Reis Mags
+1042,Tàrrega,Urgell,Lleida,135,1,Casa,Reis Mags
+1043,Gandesa,Terra Alta,Tarragona,335,0,Pis,Tió de Nadal
+1044,Les Borges Blanques,Garrigues,Lleida,240,0,Pis,Reis Mags
+1045,Girona,Gironès,Girona,170,0,Pis,Reis Mags
+1046,Vilafranca del Penedès,Alt Penedès,Barcelona,100,0,Pis,Tió de Nadal
+1047,Manlleu,Osona,Barcelona,165,0,Casa,Reis Mags
+1048,Sabadell,Vallès Occidental,Barcelona,300,0,Pis,Tió de Nadal
+1049,Salt,Gironès,Girona,255,0,Casa,Reis Mags
+1050,Terrassa,Vallès Occidental,Barcelona,455,0,Pis,Tió de Nadal
+1051,Blanes,Selva,Girona,165,0,Pis,Tió de Nadal
+1052,Girona,Gironès,Girona,555,0,Pis,Tió de Nadal
+1053,Sant Cugat del Vallès,Vallès Occidental,Barcelona,175,0,Pis,Pare Noel
+1054,Barcelona,Barcelonès,Barcelona,105,0,Casa,Reis Mags
+1055,Barcelona,Barcelonès,Barcelona,365,0,Pis,Tió de Nadal
+1056,Barcelona,Barcelonès,Barcelona,440,0,Pis,Tió de Nadal
+1057,Premià de Mar,Maresme,Barcelona,470,1,Casa,Reis Mags
+1058,Prats de Lluçanès,Lluçanès,Barcelona,255,0,Pis,Reis Mags
+1059,Sabadell,Vallès Occidental,Barcelona,195,0,Pis,Reis Mags
+1060,Santa Coloma de Farners,Selva,Girona,135,0,Pis,Pare Noel
+1061,Cornellà de Llobregat,Baix Llobregat,Barcelona,210,0,Pis,Reis Mags
+1062,Badalona,Barcelonès,Barcelona,420,0,Pis,Reis Mags
+1063,Berga,Berguedà,Barcelona,185,0,Casa,Tió de Nadal
+1064,Montblanc,Conca de Barberà,Tarragona,175,1,Casa,Pare Noel
+1065,Solsona,Solsonès,Lleida,440,0,Pis,Reis Mags
+1066,Falset,Priorat,Tarragona,190,0,Pis,Tió de Nadal
+1067,Sitges,Garraf,Barcelona,130,0,Pis,Tió de Nadal
+1068,Badalona,Barcelonès,Barcelona,165,0,Pis,Reis Mags
+1069,Terrassa,Vallès Occidental,Barcelona,405,0,Pis,Reis Mags
+1070,Blanes,Selva,Girona,390,1,Casa,Reis Mags
+1071,Cervera,Segarra,Lleida,135,1,Casa,Pare Noel
+1072,Moià,Moianès,Barcelona,95,0,Casa,Reis Mags
+1073,Santa Coloma de Gramenet,Barcelonès,Barcelona,155,0,Pis,Tió de Nadal
+1074,El Vendrell,Baix Penedès,Tarragona,260,0,Pis,Tió de Nadal
+1075,Roses,Alt Empordà,Girona,295,0,Pis,Reis Mags
+1076,Gandesa,Terra Alta,Tarragona,270,1,Casa,Reis Mags
+1077,Roses,Alt Empordà,Girona,350,0,Casa,Reis Mags
+1078,Barcelona,Barcelonès,Barcelona,250,0,Pis,Reis Mags
+1079,Ripoll,Ripollès,Girona,320,0,Pis,Tió de Nadal
+1080,Olot,Garrotxa,Girona,90,0,Pis,Reis Mags
+1081,Sant Cugat del Vallès,Vallès Occidental,Barcelona,135,0,Casa,Tió de Nadal
+1082,Sant Boi de Llobregat,Baix Llobregat,Barcelona,280,1,Casa,Tió de Nadal
+1083,Castelldefels,Baix Llobregat,Barcelona,140,0,Pis,Reis Mags
+1084,Balaguer,Noguera,Lleida,145,0,Pis,Tió de Nadal
+1085,Lleida,Segrià,Lleida,155,0,Pis,Reis Mags
+1086,Olot,Garrotxa,Girona,265,0,Casa,Pare Noel
+1087,Premià de Mar,Maresme,Barcelona,170,0,Pis,Reis Mags
+1088,Vielha,Aran,Lleida,255,0,Pis,Reis Mags
+1089,Barcelona,Barcelonès,Barcelona,315,0,Pis,Tió de Nadal
+1090,Cardedeu,Vallès Oriental,Barcelona,275,1,Pis,Reis Mags
+1091,Manresa,Bages,Barcelona,135,1,Casa,Tió de Nadal
+1092,Arenys de Mar,Maresme,Barcelona,90,0,Pis,Tió de Nadal
+1093,Girona,Gironès,Girona,135,0,Pis,Reis Mags
+1094,Sant Cugat del Vallès,Vallès Occidental,Barcelona,225,1,Casa,Reis Mags
+1095,Sort,Pallars Sobirà,Lleida,175,0,Casa,Reis Mags
+1096,Sant Feliu de Guíxols,Baix Empordà,Girona,215,1,Casa,Reis Mags
+1097,Badalona,Barcelonès,Barcelona,100,0,Casa,Tió de Nadal
+1098,Mataró,Maresme,Barcelona,110,0,Casa,Reis Mags
+1099,Reus,Baix Camp,Tarragona,300,0,Pis,Reis Mags
+1100,Granollers,Vallès Oriental,Barcelona,180,0,Pis,Pare Noel
+1101,Barcelona,Barcelonès,Barcelona,525,0,Pis,Tió de Nadal
+1102,L'Hospitalet de Llobregat,Barcelonès,Barcelona,635,0,Pis,Tió de Nadal
+1103,Rubí,Vallès Occidental,Barcelona,110,0,Pis,Tió de Nadal
+1104,Sant Feliu de Guíxols,Baix Empordà,Girona,85,0,Pis,Apalpador
+1105,Sant Feliu de Guíxols,Baix Empordà,Girona,225,1,Casa,Pare Noel
+1106,Barcelona,Barcelonès,Barcelona,240,0,Pis,Pare Noel
+1107,Sabadell,Vallès Occidental,Barcelona,165,0,Pis,Tió de Nadal
+1108,Solsona,Solsonès,Lleida,755,0,Casa,Reis Mags
+1109,Tortosa,Baix Ebre,Tarragona,190,1,Casa,Tió de Nadal
+1110,Sant Cugat del Vallès,Vallès Occidental,Barcelona,145,0,Pis,Reis Mags
+1111,Manlleu,Osona,Barcelona,150,0,Casa,Reis Mags
+1112,Barcelona,Barcelonès,Barcelona,170,0,Pis,Tió de Nadal
+1113,Tortosa,Baix Ebre,Tarragona,550,0,Pis,Reis Mags
+1114,Salt,Gironès,Girona,120,0,Pis,Tió de Nadal
+1115,Cornellà de Llobregat,Baix Llobregat,Barcelona,180,0,Casa,Apalpador
+1116,Terrassa,Vallès Occidental,Barcelona,175,1,Casa,Tió de Nadal
+1117,Gandesa,Terra Alta,Tarragona,100,0,Pis,Reis Mags
+1118,L'Hospitalet de Llobregat,Barcelonès,Barcelona,260,0,Casa,Pare Noel
+1119,Amposta,Montsià,Tarragona,170,1,Casa,Pare Noel
+1120,Arenys de Mar,Maresme,Barcelona,630,0,Casa,Reis Mags
+1121,Girona,Gironès,Girona,55,0,Pis,Reis Mags
+1122,Badalona,Barcelonès,Barcelona,245,0,Casa,Reis Mags
+1123,Manresa,Bages,Barcelona,190,1,Casa,Reis Mags
+1124,L'Hospitalet de Llobregat,Barcelonès,Barcelona,135,0,Pis,Pare Noel
+1125,Salt,Gironès,Girona,300,0,Pis,Reis Mags
+1126,Barcelona,Barcelonès,Barcelona,220,0,Pis,Reis Mags
+1127,Santa Coloma de Gramenet,Barcelonès,Barcelona,185,0,Pis,Reis Mags
+1128,Terrassa,Vallès Occidental,Barcelona,280,0,Pis,Pare Noel
+1129,Olot,Garrotxa,Girona,175,0,Pis,Tió de Nadal
+1130,Berga,Berguedà,Barcelona,120,1,Casa,Reis Mags
+1131,Palafrugell,Baix Empordà,Girona,560,1,Pis,Reis Mags
+1132,Granollers,Vallès Oriental,Barcelona,360,0,Pis,Reis Mags
+1133,Solsona,Solsonès,Lleida,155,1,Casa,Apalpador
+1134,Puigcerdà,Cerdanya,Girona,335,0,Pis,Pare Noel
+1135,El Vendrell,Baix Penedès,Tarragona,120,0,Pis,Reis Mags
+1136,Salt,Gironès,Girona,285,1,Casa,Reis Mags
+1137,Barcelona,Barcelonès,Barcelona,255,0,Casa,Pare Noel
+1138,Terrassa,Vallès Occidental,Barcelona,440,0,Casa,Tió de Nadal
+1139,Sant Feliu de Guíxols,Baix Empordà,Girona,185,1,Casa,Reis Mags
+1140,Granollers,Vallès Oriental,Barcelona,125,1,Casa,Pare Noel
+1141,Badalona,Barcelonès,Barcelona,165,0,Pis,Tió de Nadal
+1142,Premià de Mar,Maresme,Barcelona,190,0,Pis,Tió de Nadal
+1143,Figueres,Alt Empordà,Girona,100,0,Casa,Pare Noel
+1144,Terrassa,Vallès Occidental,Barcelona,145,0,Pis,Tió de Nadal
+1145,Barcelona,Barcelonès,Barcelona,640,0,Pis,Reis Mags
+1146,Manresa,Bages,Barcelona,370,0,Pis,Reis Mags
+1147,Terrassa,Vallès Occidental,Barcelona,100,0,Pis,Tió de Nadal
+1148,Premià de Mar,Maresme,Barcelona,200,0,Casa,Tió de Nadal
+1149,Badalona,Barcelonès,Barcelona,210,0,Pis,Pare Noel
+1150,Mataró,Maresme,Barcelona,225,1,Casa,Tió de Nadal
+1151,Reus,Baix Camp,Tarragona,235,0,Pis,Tió de Nadal
+1152,Lleida,Segrià,Lleida,80,0,Pis,Pare Noel
+1153,Reus,Baix Camp,Tarragona,140,0,Pis,Reis Mags
+1154,Vilafranca del Penedès,Alt Penedès,Barcelona,115,0,Casa,Tió de Nadal
+1155,Reus,Baix Camp,Tarragona,210,0,Casa,Reis Mags
+1156,Santa Coloma de Farners,Selva,Girona,395,0,Pis,Reis Mags
+1157,Olot,Garrotxa,Girona,140,0,Casa,Pare Noel
+1158,Salou,Tarragonès,Tarragona,300,0,Pis,Pare Noel
+1159,Salou,Tarragonès,Tarragona,215,0,Casa,Tió de Nadal
+1160,Barcelona,Barcelonès,Barcelona,290,0,Pis,Tió de Nadal
+1161,Les Borges Blanques,Garrigues,Lleida,220,0,Casa,Tió de Nadal
+1162,Tarragona,Tarragonès,Tarragona,170,0,Pis,Tió de Nadal
+1163,Lleida,Segrià,Lleida,175,0,Pis,Tió de Nadal
+1164,Lleida,Segrià,Lleida,240,0,Pis,Tió de Nadal
+1165,Les Borges Blanques,Garrigues,Lleida,130,0,Pis,Tió de Nadal
+1166,Rubí,Vallès Occidental,Barcelona,325,0,Pis,Tió de Nadal
+1167,Barcelona,Barcelonès,Barcelona,185,0,Pis,Reis Mags
+1168,Tarragona,Tarragonès,Tarragona,360,0,Casa,Reis Mags
+1169,Manresa,Bages,Barcelona,245,1,Casa,Tió de Nadal
+1170,Salou,Tarragonès,Tarragona,605,0,Pis,Reis Mags
+1171,Vilafranca del Penedès,Alt Penedès,Barcelona,130,0,Pis,Reis Mags
+1172,Barcelona,Barcelonès,Barcelona,510,0,Pis,Reis Mags
+1173,Sant Boi de Llobregat,Baix Llobregat,Barcelona,180,1,Casa,Reis Mags
+1174,Reus,Baix Camp,Tarragona,150,1,Casa,Reis Mags
+1175,Blanes,Selva,Girona,105,0,Pis,Reis Mags
+1176,Barcelona,Barcelonès,Barcelona,130,0,Pis,Tió de Nadal
+1177,Salt,Gironès,Girona,245,0,Pis,Tió de Nadal
+1178,Manresa,Bages,Barcelona,260,0,Casa,Apalpador
+1179,Rubí,Vallès Occidental,Barcelona,225,0,Pis,Reis Mags
+1180,El Pont de Suert,Alta Ribagorça,Lleida,515,0,Casa,Reis Mags
+1181,Mataró,Maresme,Barcelona,110,1,Casa,Tió de Nadal
+1182,Martorell,Baix Llobregat,Barcelona,505,0,Pis,Tió de Nadal
+1183,Terrassa,Vallès Occidental,Barcelona,150,0,Pis,Reis Mags
+1184,Banyoles,Pla de l'Estany,Girona,245,0,Pis,Reis Mags
+1185,Barcelona,Barcelonès,Barcelona,145,0,Pis,Reis Mags
+1186,Rubí,Vallès Occidental,Barcelona,210,0,Pis,Reis Mags
+1187,Prats de Lluçanès,Lluçanès,Barcelona,190,0,Pis,Tió de Nadal
+1188,Sitges,Garraf,Barcelona,90,1,Casa,Reis Mags
+1189,Badalona,Barcelonès,Barcelona,250,0,Pis,Tió de Nadal
+1190,Sabadell,Vallès Occidental,Barcelona,160,0,Pis,Pare Noel
+1191,Barcelona,Barcelonès,Barcelona,125,0,Pis,Pare Noel
+1192,Berga,Berguedà,Barcelona,190,0,Pis,Reis Mags
+1193,Mollerussa,Pla d'Urgell,Lleida,100,0,Pis,Reis Mags
+1194,Vilafranca del Penedès,Alt Penedès,Barcelona,155,0,Casa,Reis Mags
+1195,Ripoll,Ripollès,Girona,180,1,Casa,Tió de Nadal
+1196,Premià de Mar,Maresme,Barcelona,220,0,Pis,Tió de Nadal
+1197,Sitges,Garraf,Barcelona,670,1,Casa,Pare Noel
+1198,Girona,Gironès,Girona,245,0,Pis,Reis Mags
+1199,Girona,Gironès,Girona,145,0,Pis,Amic invisible
+1200,Sabadell,Vallès Occidental,Barcelona,145,0,Pis,Tió de Nadal
+1201,Moià,Moianès,Barcelona,215,0,Pis,Reis Mags
+1202,Sant Cugat del Vallès,Vallès Occidental,Barcelona,105,1,Casa,Tió de Nadal
+1203,Manlleu,Osona,Barcelona,165,0,Casa,Tió de Nadal
+1204,Rubí,Vallès Occidental,Barcelona,155,0,Pis,Pare Noel
+1205,Barcelona,Barcelonès,Barcelona,235,0,Pis,Tió de Nadal
+1206,Martorell,Baix Llobregat,Barcelona,230,0,Pis,Pare Noel
+1207,Barcelona,Barcelonès,Barcelona,175,0,Pis,Tió de Nadal
+1208,Terrassa,Vallès Occidental,Barcelona,195,0,Casa,Tió de Nadal
+1209,Figueres,Alt Empordà,Girona,170,0,Casa,Reis Mags
+1210,La Seu d'Urgell,Alt Urgell,Lleida,180,0,Casa,Tió de Nadal
+1211,Cornellà de Llobregat,Baix Llobregat,Barcelona,265,1,Casa,Reis Mags
+1212,Mollet del Vallès,Vallès Oriental,Barcelona,170,1,Casa,Tió de Nadal
+1213,Manresa,Bages,Barcelona,250,0,Pis,Reis Mags
+1214,Badalona,Barcelonès,Barcelona,205,0,Pis,Reis Mags
+1215,Barcelona,Barcelonès,Barcelona,155,0,Pis,Tió de Nadal
+1216,Granollers,Vallès Oriental,Barcelona,195,1,Pis,Pare Noel
+1217,Reus,Baix Camp,Tarragona,125,0,Pis,Reis Mags
+1218,Sant Boi de Llobregat,Baix Llobregat,Barcelona,145,0,Pis,Pare Noel
+1219,Prats de Lluçanès,Lluçanès,Barcelona,510,0,Pis,Tió de Nadal
+1220,Igualada,Anoia,Barcelona,200,0,Pis,Tió de Nadal
+1221,Tarragona,Tarragonès,Tarragona,295,0,Pis,Pare Noel
+1222,Barcelona,Barcelonès,Barcelona,540,0,Pis,Reis Mags
+1223,Tortosa,Baix Ebre,Tarragona,100,1,Casa,Reis Mags
+1224,Girona,Gironès,Girona,275,0,Pis,Reis Mags
+1225,Mataró,Maresme,Barcelona,265,0,Casa,Reis Mags
+1226,Castelldefels,Baix Llobregat,Barcelona,285,0,Pis,Reis Mags
+1227,Les Borges Blanques,Garrigues,Lleida,325,1,Casa,Reis Mags
+1228,Olot,Garrotxa,Girona,645,0,Pis,Reis Mags
+1229,Vilafranca del Penedès,Alt Penedès,Barcelona,80,0,Pis,Reis Mags
+1230,Balaguer,Noguera,Lleida,375,0,Pis,Tió de Nadal
+1231,Sant Cugat del Vallès,Vallès Occidental,Barcelona,300,0,Pis,Reis Mags
+1232,Tarragona,Tarragonès,Tarragona,75,0,Pis,Pare Noel
+1233,Lleida,Segrià,Lleida,165,0,Pis,Tió de Nadal
+1234,Badalona,Barcelonès,Barcelona,455,0,Pis,Tió de Nadal
+1235,Martorell,Baix Llobregat,Barcelona,260,0,Casa,Reis Mags
+1236,Montblanc,Conca de Barberà,Tarragona,170,0,Pis,Reis Mags
+1237,Ripoll,Ripollès,Girona,490,1,Casa,Reis Mags
+1238,Cornellà de Llobregat,Baix Llobregat,Barcelona,225,0,Pis,Pare Noel
+1239,Reus,Baix Camp,Tarragona,145,0,Pis,Reis Mags
+1240,Sant Cugat del Vallès,Vallès Occidental,Barcelona,450,0,Pis,Tió de Nadal
+1241,Girona,Gironès,Girona,200,1,Pis,Tió de Nadal
+1242,Barcelona,Barcelonès,Barcelona,185,0,Pis,Reis Mags
+1243,Barcelona,Barcelonès,Barcelona,580,0,Casa,Tió de Nadal
+1244,Sabadell,Vallès Occidental,Barcelona,350,0,Pis,Pare Noel
+1245,Arenys de Mar,Maresme,Barcelona,290,0,Pis,Reis Mags
+1246,Figueres,Alt Empordà,Girona,310,1,Casa,Tió de Nadal
+1247,Granollers,Vallès Oriental,Barcelona,340,0,Pis,Reis Mags
+1248,Salou,Tarragonès,Tarragona,190,0,Casa,Reis Mags
+1249,Figueres,Alt Empordà,Girona,140,0,Pis,Tió de Nadal
+1250,Tremp,Pallars Jussà,Lleida,225,0,Pis,Tió de Nadal
+1251,Manresa,Bages,Barcelona,140,1,Casa,Reis Mags
+1252,Manresa,Bages,Barcelona,245,0,Casa,Pare Noel
+1253,Reus,Baix Camp,Tarragona,355,0,Pis,Pare Noel
+1254,L'Hospitalet de Llobregat,Barcelonès,Barcelona,185,0,Casa,Reis Mags
+1255,Manresa,Bages,Barcelona,320,1,Casa,Reis Mags
+1256,Castelldefels,Baix Llobregat,Barcelona,320,0,Casa,Reis Mags
+1257,Sant Feliu de Guíxols,Baix Empordà,Girona,160,0,Pis,Tió de Nadal
+1258,Castelldefels,Baix Llobregat,Barcelona,190,1,Casa,Reis Mags
+1259,Terrassa,Vallès Occidental,Barcelona,190,0,Casa,Reis Mags
+1260,Igualada,Anoia,Barcelona,200,0,Pis,Reis Mags
+1261,Badalona,Barcelonès,Barcelona,105,1,Casa,Pare Noel
+1262,L'Hospitalet de Llobregat,Barcelonès,Barcelona,110,0,Casa,Reis Mags
+1263,Granollers,Vallès Oriental,Barcelona,310,0,Pis,Reis Mags
+1264,Igualada,Anoia,Barcelona,310,0,Pis,Reis Mags
+1265,Vilafranca del Penedès,Alt Penedès,Barcelona,145,0,Pis,Reis Mags
+1266,Barcelona,Barcelonès,Barcelona,135,0,Pis,Reis Mags
+1267,Sitges,Garraf,Barcelona,210,1,Casa,Tió de Nadal
+1268,Sant Boi de Llobregat,Baix Llobregat,Barcelona,175,0,Pis,Reis Mags
+1269,Cornellà de Llobregat,Baix Llobregat,Barcelona,310,1,Casa,Reis Mags
+1270,Mollet del Vallès,Vallès Oriental,Barcelona,95,0,Pis,Reis Mags
+1271,Barcelona,Barcelonès,Barcelona,215,0,Pis,Pare Noel
+1272,Olot,Garrotxa,Girona,270,0,Casa,Tió de Nadal
+1273,Manresa,Bages,Barcelona,145,0,Pis,Reis Mags
+1274,Barcelona,Barcelonès,Barcelona,290,0,Pis,Reis Mags
+1275,Terrassa,Vallès Occidental,Barcelona,250,0,Pis,Tió de Nadal
+1276,Tàrrega,Urgell,Lleida,160,0,Casa,Tió de Nadal
+1277,Barcelona,Barcelonès,Barcelona,130,0,Pis,Reis Mags
+1278,Blanes,Selva,Girona,175,0,Pis,Tió de Nadal
+1279,Mollet del Vallès,Vallès Oriental,Barcelona,100,0,Pis,Tió de Nadal
+1280,Lleida,Segrià,Lleida,155,0,Pis,Pare Noel
+1281,Terrassa,Vallès Occidental,Barcelona,220,0,Pis,Pare Noel
+1282,Tàrrega,Urgell,Lleida,150,0,Pis,Tió de Nadal
+1283,Barcelona,Barcelonès,Barcelona,325,0,Pis,Tió de Nadal
+1284,Terrassa,Vallès Occidental,Barcelona,280,0,Pis,Reis Mags
+1285,Tortosa,Baix Ebre,Tarragona,90,1,Casa,Tió de Nadal
+1286,Reus,Baix Camp,Tarragona,400,0,Pis,Tió de Nadal
+1287,Salou,Tarragonès,Tarragona,365,0,Pis,Tió de Nadal
+1288,L'Hospitalet de Llobregat,Barcelonès,Barcelona,250,0,Pis,Reis Mags
+1289,Girona,Gironès,Girona,160,0,Pis,Pare Noel
+1290,Martorell,Baix Llobregat,Barcelona,180,0,Pis,Tió de Nadal
+1291,Manresa,Bages,Barcelona,740,0,Pis,Reis Mags
+1292,Vielha,Aran,Lleida,330,0,Pis,Pare Noel
+1293,Falset,Priorat,Tarragona,275,0,Pis,Tió de Nadal
+1294,Rubí,Vallès Occidental,Barcelona,405,0,Pis,Tió de Nadal
+1295,Vilafranca del Penedès,Alt Penedès,Barcelona,690,0,Pis,Reis Mags
+1296,Barcelona,Barcelonès,Barcelona,190,0,Pis,Pare Noel
+1297,Igualada,Anoia,Barcelona,155,1,Casa,Tió de Nadal
+1298,Granollers,Vallès Oriental,Barcelona,200,1,Pis,Pare Noel
+1299,Barcelona,Barcelonès,Barcelona,285,0,Pis,Tió de Nadal
+1300,Tarragona,Tarragonès,Tarragona,700,0,Pis,Tió de Nadal
+1301,Manresa,Bages,Barcelona,190,0,Casa,Tió de Nadal
+1302,Barcelona,Barcelonès,Barcelona,425,0,Pis,Reis Mags
+1303,Sabadell,Vallès Occidental,Barcelona,120,0,Pis,Reis Mags
+1304,Cambrils,Baix Camp,Tarragona,85,1,Pis,Olentzero
+1305,Reus,Baix Camp,Tarragona,170,0,Pis,Tió de Nadal
+1306,Les Borges Blanques,Garrigues,Lleida,385,0,Casa,Reis Mags
+1307,Puigcerdà,Cerdanya,Girona,180,1,Casa,Reis Mags
+1308,Vilafranca del Penedès,Alt Penedès,Barcelona,160,0,Casa,Reis Mags
+1309,Arenys de Mar,Maresme,Barcelona,375,0,Pis,Tió de Nadal
+1310,Girona,Gironès,Girona,490,0,Casa,Tió de Nadal
+1311,Barcelona,Barcelonès,Barcelona,260,0,Pis,Reis Mags
+1312,Vic,Osona,Barcelona,225,0,Pis,Tió de Nadal
+1313,Manlleu,Osona,Barcelona,400,0,Pis,Reis Mags
+1314,Lleida,Segrià,Lleida,605,0,Casa,Tió de Nadal
+1315,Badalona,Barcelonès,Barcelona,105,0,Pis,Reis Mags
+1316,Olot,Garrotxa,Girona,195,0,Pis,Reis Mags
+1317,Vilafranca del Penedès,Alt Penedès,Barcelona,470,0,Pis,Reis Mags
+1318,Rubí,Vallès Occidental,Barcelona,85,0,Pis,Tió de Nadal
+1319,Salou,Tarragonès,Tarragona,275,0,Pis,Tió de Nadal
+1320,Terrassa,Vallès Occidental,Barcelona,70,0,Pis,Pare Noel
+1321,Reus,Baix Camp,Tarragona,380,0,Pis,Reis Mags
+1322,Tàrrega,Urgell,Lleida,200,0,Pis,Tió de Nadal
+1323,Vielha,Aran,Lleida,165,0,Casa,Reis Mags
+1324,Santa Coloma de Gramenet,Barcelonès,Barcelona,215,0,Pis,Tió de Nadal
+1325,Mataró,Maresme,Barcelona,290,0,Pis,Pare Noel
+1326,Ripoll,Ripollès,Girona,195,0,Pis,Reis Mags
+1327,Manlleu,Osona,Barcelona,105,1,Casa,Reis Mags
+1328,Rubí,Vallès Occidental,Barcelona,90,1,Pis,Apalpador
+1329,Barcelona,Barcelonès,Barcelona,465,0,Pis,Tió de Nadal
+1330,Barcelona,Barcelonès,Barcelona,140,0,Pis,Tió de Nadal
+1331,Vielha,Aran,Lleida,185,0,Pis,Tió de Nadal
+1332,Tàrrega,Urgell,Lleida,300,0,Pis,Reis Mags
+1333,Tarragona,Tarragonès,Tarragona,640,0,Pis,Pare Noel
+1334,Tortosa,Baix Ebre,Tarragona,135,0,Casa,Tió de Nadal
+1335,Barcelona,Barcelonès,Barcelona,145,0,Pis,Reis Mags
+1336,Martorell,Baix Llobregat,Barcelona,670,0,Pis,Reis Mags
+1337,Tarragona,Tarragonès,Tarragona,110,1,Casa,Pare Noel
+1338,Sort,Pallars Sobirà,Lleida,140,0,Pis,Reis Mags
+1339,Badalona,Barcelonès,Barcelona,225,0,Pis,Reis Mags
+1340,Mataró,Maresme,Barcelona,505,0,Pis,Olentzero
+1341,Reus,Baix Camp,Tarragona,260,0,Pis,Tió de Nadal
+1342,Sabadell,Vallès Occidental,Barcelona,365,0,Pis,Reis Mags
+1343,Vic,Osona,Barcelona,365,0,Casa,Tió de Nadal
+1344,Amposta,Montsià,Tarragona,205,0,Pis,Reis Mags
+1345,Manresa,Bages,Barcelona,190,0,Pis,Reis Mags
+1346,Sant Boi de Llobregat,Baix Llobregat,Barcelona,260,0,Pis,Reis Mags
+1347,Santa Coloma de Farners,Selva,Girona,80,0,Pis,Tió de Nadal
+1348,Sant Cugat del Vallès,Vallès Occidental,Barcelona,160,0,Pis,Tió de Nadal
+1349,Terrassa,Vallès Occidental,Barcelona,380,0,Pis,Pare Noel
+1350,Girona,Gironès,Girona,215,0,Pis,Pare Noel
+1351,Premià de Mar,Maresme,Barcelona,155,0,Casa,Tió de Nadal
+1352,Salou,Tarragonès,Tarragona,235,0,Casa,Pare Noel
+1353,Castelldefels,Baix Llobregat,Barcelona,485,0,Casa,Reis Mags
+1354,Cornellà de Llobregat,Baix Llobregat,Barcelona,130,1,Casa,Tió de Nadal
+1355,Sant Feliu de Guíxols,Baix Empordà,Girona,145,0,Pis,Tió de Nadal
+1356,Mataró,Maresme,Barcelona,215,0,Pis,Reis Mags
+1357,Barcelona,Barcelonès,Barcelona,135,0,Pis,Reis Mags
+1358,Blanes,Selva,Girona,240,0,Pis,Reis Mags
+1359,Mataró,Maresme,Barcelona,195,0,Casa,Tió de Nadal
+1360,Sitges,Garraf,Barcelona,115,1,Casa,Reis Mags
+1361,Figueres,Alt Empordà,Girona,255,0,Pis,Pare Noel
+1362,Sabadell,Vallès Occidental,Barcelona,220,1,Casa,Reis Mags
+1363,Barcelona,Barcelonès,Barcelona,335,1,Casa,Tió de Nadal
+1364,Badalona,Barcelonès,Barcelona,280,0,Pis,Reis Mags
+1365,Sant Feliu de Guíxols,Baix Empordà,Girona,105,0,Pis,Reis Mags
+1366,Gandesa,Terra Alta,Tarragona,55,1,Casa,Reis Mags
+1367,Vilafranca del Penedès,Alt Penedès,Barcelona,120,1,Casa,Tió de Nadal
+1368,Sitges,Garraf,Barcelona,105,0,Pis,Reis Mags
+1369,Valls,Alt Camp,Tarragona,185,0,Casa,Tió de Nadal
+1370,Santa Coloma de Gramenet,Barcelonès,Barcelona,120,0,Pis,Tió de Nadal
+1371,Puigcerdà,Cerdanya,Girona,335,0,Casa,Amic invisible
+1372,Olot,Garrotxa,Girona,265,1,Casa,Reis Mags
+1373,Sant Cugat del Vallès,Vallès Occidental,Barcelona,290,0,Pis,Tió de Nadal
+1374,Cerdanyola del Vallès,Vallès Occidental,Barcelona,255,0,Casa,Reis Mags
+1375,Puigcerdà,Cerdanya,Girona,150,0,Casa,Reis Mags
+1376,Arenys de Mar,Maresme,Barcelona,85,0,Pis,Reis Mags
+1377,Granollers,Vallès Oriental,Barcelona,280,0,Pis,Tió de Nadal
+1378,Igualada,Anoia,Barcelona,405,1,Casa,Tió de Nadal
+1379,Barcelona,Barcelonès,Barcelona,145,0,Pis,Tió de Nadal
+1380,Rubí,Vallès Occidental,Barcelona,170,0,Pis,Reis Mags
+1381,Figueres,Alt Empordà,Girona,390,0,Pis,Tió de Nadal
+1382,Barcelona,Barcelonès,Barcelona,175,0,Pis,Reis Mags
+1383,Reus,Baix Camp,Tarragona,515,0,Pis,Reis Mags
+1384,Sabadell,Vallès Occidental,Barcelona,225,0,Pis,Reis Mags
+1385,Salou,Tarragonès,Tarragona,150,0,Pis,Tió de Nadal
+1386,Santa Coloma de Gramenet,Barcelonès,Barcelona,590,1,Casa,Pare Noel
+1387,Les Borges Blanques,Garrigues,Lleida,260,1,Casa,Reis Mags
+1388,Manlleu,Osona,Barcelona,210,0,Pis,Olentzero
+1389,Cambrils,Baix Camp,Tarragona,190,1,Casa,Pare Noel
+1390,Mollet del Vallès,Vallès Oriental,Barcelona,620,0,Pis,Reis Mags
+1391,Girona,Gironès,Girona,345,1,Pis,Reis Mags
+1392,Lleida,Segrià,Lleida,165,0,Pis,Pare Noel
+1393,Mataró,Maresme,Barcelona,155,0,Casa,Reis Mags
+1394,Barcelona,Barcelonès,Barcelona,230,0,Casa,Reis Mags
+1395,Mataró,Maresme,Barcelona,200,0,Pis,Tió de Nadal
+1396,Lleida,Segrià,Lleida,950,0,Pis,Reis Mags
+1397,Girona,Gironès,Girona,435,0,Pis,Tió de Nadal
+1398,Cerdanyola del Vallès,Vallès Occidental,Barcelona,330,0,Casa,Reis Mags
+1399,Sitges,Garraf,Barcelona,335,0,Pis,Reis Mags
+1400,Mollerussa,Pla d'Urgell,Lleida,900,0,Pis,Tió de Nadal
+1401,Terrassa,Vallès Occidental,Barcelona,185,1,Casa,Reis Mags
+1402,Vic,Osona,Barcelona,195,0,Pis,Tió de Nadal
+1403,Terrassa,Vallès Occidental,Barcelona,325,0,Pis,Tió de Nadal
+1404,Sant Boi de Llobregat,Baix Llobregat,Barcelona,225,0,Pis,Reis Mags
+1405,Valls,Alt Camp,Tarragona,230,0,Pis,Reis Mags
+1406,Sabadell,Vallès Occidental,Barcelona,235,1,Pis,Pare Noel
+1407,Premià de Mar,Maresme,Barcelona,725,0,Pis,Tió de Nadal
+1408,Barcelona,Barcelonès,Barcelona,90,0,Pis,Tió de Nadal
+1409,Sant Boi de Llobregat,Baix Llobregat,Barcelona,70,0,Pis,Reis Mags
+1410,Santa Coloma de Gramenet,Barcelonès,Barcelona,180,1,Casa,Tió de Nadal
+1411,Sant Feliu de Guíxols,Baix Empordà,Girona,530,1,Pis,Reis Mags
+1412,Martorell,Baix Llobregat,Barcelona,285,1,Casa,Reis Mags
+1413,La Seu d'Urgell,Alt Urgell,Lleida,370,0,Casa,Tió de Nadal
+1414,Mataró,Maresme,Barcelona,370,0,Casa,Tió de Nadal
+1415,L'Hospitalet de Llobregat,Barcelonès,Barcelona,640,0,Pis,Reis Mags
+1416,Reus,Baix Camp,Tarragona,260,0,Pis,Tió de Nadal
+1417,Montblanc,Conca de Barberà,Tarragona,220,0,Casa,Reis Mags
+1418,Sabadell,Vallès Occidental,Barcelona,315,0,Pis,Reis Mags
+1419,Montblanc,Conca de Barberà,Tarragona,340,1,Casa,Reis Mags
+1420,Vic,Osona,Barcelona,805,1,Pis,Tió de Nadal
+1421,Terrassa,Vallès Occidental,Barcelona,150,0,Pis,Reis Mags
+1422,Cornellà de Llobregat,Baix Llobregat,Barcelona,235,0,Pis,Tió de Nadal
+1423,Banyoles,Pla de l'Estany,Girona,90,1,Casa,Reis Mags
+1424,Mollet del Vallès,Vallès Oriental,Barcelona,200,0,Pis,Reis Mags
+1425,Cerdanyola del Vallès,Vallès Occidental,Barcelona,125,0,Pis,Reis Mags
+1426,L'Hospitalet de Llobregat,Barcelonès,Barcelona,95,0,Casa,Reis Mags
+1427,Santa Coloma de Farners,Selva,Girona,555,1,Casa,Tió de Nadal
+1428,Manresa,Bages,Barcelona,285,0,Pis,Pare Noel
+1429,Olot,Garrotxa,Girona,355,1,Casa,Reis Mags
+1430,Vilanova i la Geltrú,Garraf,Barcelona,140,1,Casa,Pare Noel
+1431,Arenys de Mar,Maresme,Barcelona,175,0,Pis,Reis Mags
+1432,L'Hospitalet de Llobregat,Barcelonès,Barcelona,135,0,Pis,Reis Mags
+1433,Sant Feliu de Guíxols,Baix Empordà,Girona,240,1,Casa,Tió de Nadal
+1434,Mataró,Maresme,Barcelona,305,0,Pis,Tió de Nadal
+1435,Vilafranca del Penedès,Alt Penedès,Barcelona,550,0,Pis,Tió de Nadal
+1436,Cambrils,Baix Camp,Tarragona,325,0,Pis,Tió de Nadal
+1437,Gandesa,Terra Alta,Tarragona,230,0,Casa,Reis Mags
+1438,Barcelona,Barcelonès,Barcelona,205,0,Pis,Tió de Nadal
+1439,Vilafranca del Penedès,Alt Penedès,Barcelona,115,0,Pis,Tió de Nadal
+1440,Reus,Baix Camp,Tarragona,330,0,Pis,Reis Mags
+1441,Terrassa,Vallès Occidental,Barcelona,275,1,Pis,Tió de Nadal
+1442,Terrassa,Vallès Occidental,Barcelona,190,0,Pis,Reis Mags
+1443,Premià de Mar,Maresme,Barcelona,190,0,Pis,Tió de Nadal
+1444,Lleida,Segrià,Lleida,250,0,Pis,Reis Mags
+1445,Girona,Gironès,Girona,220,0,Pis,Reis Mags
+1446,Tàrrega,Urgell,Lleida,495,0,Pis,Tió de Nadal
+1447,Tàrrega,Urgell,Lleida,190,0,Pis,Tió de Nadal
+1448,Barcelona,Barcelonès,Barcelona,320,0,Pis,Reis Mags
+1449,Salou,Tarragonès,Tarragona,125,0,Pis,Reis Mags
+1450,Olot,Garrotxa,Girona,130,0,Casa,Tió de Nadal
+1451,Salou,Tarragonès,Tarragona,220,0,Pis,Reis Mags
+1452,Tortosa,Baix Ebre,Tarragona,180,0,Pis,Pare Noel
+1453,Barcelona,Barcelonès,Barcelona,180,0,Pis,Tió de Nadal
+1454,Blanes,Selva,Girona,165,0,Pis,Reis Mags
+1455,Vilafranca del Penedès,Alt Penedès,Barcelona,185,0,Pis,Pare Noel
+1456,Barcelona,Barcelonès,Barcelona,370,0,Pis,Pare Noel
+1457,Vilafranca del Penedès,Alt Penedès,Barcelona,650,0,Pis,Reis Mags
+1458,Igualada,Anoia,Barcelona,295,0,Pis,Reis Mags
+1459,Tortosa,Baix Ebre,Tarragona,160,0,Casa,Tió de Nadal
+1460,Sant Cugat del Vallès,Vallès Occidental,Barcelona,390,1,Casa,Tió de Nadal
+1461,Barcelona,Barcelonès,Barcelona,185,0,Pis,Tió de Nadal
+1462,Berga,Berguedà,Barcelona,245,0,Casa,Tió de Nadal
+1463,Badalona,Barcelonès,Barcelona,75,0,Pis,Reis Mags
+1464,Barcelona,Barcelonès,Barcelona,170,0,Pis,Tió de Nadal
+1465,Vilanova i la Geltrú,Garraf,Barcelona,170,1,Casa,Reis Mags
+1466,Reus,Baix Camp,Tarragona,270,0,Pis,Tió de Nadal
+1467,Rubí,Vallès Occidental,Barcelona,305,0,Casa,Reis Mags
+1468,Vilanova i la Geltrú,Garraf,Barcelona,100,0,Pis,Tió de Nadal
+1469,Barcelona,Barcelonès,Barcelona,205,0,Pis,Reis Mags
+1470,Tortosa,Baix Ebre,Tarragona,290,0,Casa,Reis Mags
+1471,Barcelona,Barcelonès,Barcelona,400,0,Pis,Reis Mags
+1472,Barcelona,Barcelonès,Barcelona,250,0,Casa,Tió de Nadal
+1473,Salou,Tarragonès,Tarragona,370,1,Casa,Pare Noel
+1474,Mataró,Maresme,Barcelona,150,0,Pis,Reis Mags
+1475,Santa Coloma de Farners,Selva,Girona,330,0,Casa,Reis Mags
+1476,Moià,Moianès,Barcelona,130,1,Casa,Reis Mags
+1477,Arenys de Mar,Maresme,Barcelona,185,0,Pis,Reis Mags
+1478,Sort,Pallars Sobirà,Lleida,85,1,Casa,Reis Mags
+1479,El Vendrell,Baix Penedès,Tarragona,145,1,Casa,Tió de Nadal
+1480,Lleida,Segrià,Lleida,170,0,Pis,Reis Mags
+1481,Arenys de Mar,Maresme,Barcelona,445,0,Pis,Tió de Nadal
+1482,Barcelona,Barcelonès,Barcelona,205,0,Pis,Reis Mags
+1483,Banyoles,Pla de l'Estany,Girona,290,0,Casa,Reis Mags
+1484,Lleida,Segrià,Lleida,245,0,Pis,Tió de Nadal
+1485,Banyoles,Pla de l'Estany,Girona,190,0,Casa,Reis Mags
+1486,Lleida,Segrià,Lleida,375,0,Pis,Tió de Nadal
+1487,Cambrils,Baix Camp,Tarragona,535,0,Pis,Reis Mags
+1488,Blanes,Selva,Girona,510,1,Casa,Reis Mags
+1489,Tortosa,Baix Ebre,Tarragona,445,0,Casa,Tió de Nadal
+1490,Puigcerdà,Cerdanya,Girona,105,0,Casa,Tió de Nadal
+1491,Cerdanyola del Vallès,Vallès Occidental,Barcelona,345,0,Casa,Reis Mags
+1492,Rubí,Vallès Occidental,Barcelona,285,0,Pis,Tió de Nadal
+1493,Blanes,Selva,Girona,420,0,Pis,Tió de Nadal
+1494,Sitges,Garraf,Barcelona,95,1,Casa,Pare Noel
+1495,Barcelona,Barcelonès,Barcelona,155,0,Pis,Tió de Nadal
+1496,Cardedeu,Vallès Oriental,Barcelona,300,0,Pis,Pare Noel
+1497,Barcelona,Barcelonès,Barcelona,290,0,Pis,Reis Mags
+1498,Cerdanyola del Vallès,Vallès Occidental,Barcelona,200,0,Pis,Tió de Nadal
+1499,Santa Coloma de Gramenet,Barcelonès,Barcelona,105,0,Pis,Reis Mags
+1500,Blanes,Selva,Girona,275,0,Pis,Tió de Nadal
+1501,Barcelona,Barcelonès,Barcelona,290,0,Casa,Pare Noel
+1502,Terrassa,Vallès Occidental,Barcelona,205,0,Pis,Reis Mags
+1503,Barcelona,Barcelonès,Barcelona,120,0,Pis,Tió de Nadal
+1504,Barcelona,Barcelonès,Barcelona,200,0,Pis,Reis Mags
+1505,El Vendrell,Baix Penedès,Tarragona,355,0,Casa,Reis Mags
+1506,Cornellà de Llobregat,Baix Llobregat,Barcelona,425,1,Casa,Reis Mags
+1507,Reus,Baix Camp,Tarragona,515,0,Casa,Reis Mags
+1508,Puigcerdà,Cerdanya,Girona,295,0,Pis,Reis Mags
+1509,Tremp,Pallars Jussà,Lleida,295,0,Casa,Tió de Nadal
+1510,Tàrrega,Urgell,Lleida,290,1,Casa,Tió de Nadal
+1511,Ripoll,Ripollès,Girona,195,0,Pis,Tió de Nadal
+1512,Vic,Osona,Barcelona,430,1,Casa,Apalpador
+1513,Barcelona,Barcelonès,Barcelona,170,1,Casa,Pare Noel
+1514,Olot,Garrotxa,Girona,260,0,Pis,Reis Mags
+1515,Santa Coloma de Farners,Selva,Girona,220,0,Pis,Pare Noel
+1516,Barcelona,Barcelonès,Barcelona,120,0,Pis,Tió de Nadal
+1517,Cornellà de Llobregat,Baix Llobregat,Barcelona,190,0,Pis,Pare Noel
+1518,Manlleu,Osona,Barcelona,195,0,Pis,Reis Mags
+1519,Ripoll,Ripollès,Girona,175,0,Pis,Tió de Nadal
+1520,Vilafranca del Penedès,Alt Penedès,Barcelona,355,0,Pis,Tió de Nadal
+1521,Móra d'Ebre,Ribera d'Ebre,Tarragona,195,0,Pis,Reis Mags
+1522,Girona,Gironès,Girona,185,0,Pis,Pare Noel
+1523,Barcelona,Barcelonès,Barcelona,180,0,Pis,Tió de Nadal
+1524,Terrassa,Vallès Occidental,Barcelona,120,1,Casa,Reis Mags
+1525,Blanes,Selva,Girona,270,0,Pis,Pare Noel
+1526,Granollers,Vallès Oriental,Barcelona,315,0,Pis,Tió de Nadal
+1527,Terrassa,Vallès Occidental,Barcelona,285,1,Pis,Tió de Nadal
+1528,L'Hospitalet de Llobregat,Barcelonès,Barcelona,125,0,Pis,Reis Mags
+1529,Lleida,Segrià,Lleida,220,1,Pis,Reis Mags
+1530,Barcelona,Barcelonès,Barcelona,240,0,Casa,Tió de Nadal
+1531,Falset,Priorat,Tarragona,105,0,Pis,Reis Mags
+1532,Barcelona,Barcelonès,Barcelona,185,1,Casa,Pare Noel
+1533,Figueres,Alt Empordà,Girona,300,0,Pis,Pare Noel
+1534,Lleida,Segrià,Lleida,435,0,Pis,Reis Mags
+1535,Vilanova i la Geltrú,Garraf,Barcelona,170,0,Casa,Tió de Nadal
+1536,Sant Boi de Llobregat,Baix Llobregat,Barcelona,155,0,Casa,Tió de Nadal
+1537,Vic,Osona,Barcelona,305,1,Casa,Reis Mags
+1538,Sant Feliu de Guíxols,Baix Empordà,Girona,140,0,Pis,Tió de Nadal
+1539,Barcelona,Barcelonès,Barcelona,410,0,Casa,Pare Noel
+1540,Sitges,Garraf,Barcelona,495,0,Casa,Pare Noel
+1541,Girona,Gironès,Girona,140,0,Pis,Reis Mags
+1542,Olot,Garrotxa,Girona,105,1,Casa,Reis Mags
+1543,Barcelona,Barcelonès,Barcelona,240,0,Pis,Tió de Nadal
+1544,Les Borges Blanques,Garrigues,Lleida,160,0,Casa,Reis Mags
+1545,Vic,Osona,Barcelona,110,0,Pis,Pare Noel
+1546,El Pont de Suert,Alta Ribagorça,Lleida,130,1,Casa,Tió de Nadal
+1547,Vilafranca del Penedès,Alt Penedès,Barcelona,155,0,Casa,Reis Mags
+1548,Tortosa,Baix Ebre,Tarragona,225,1,Casa,Tió de Nadal
+1549,Valls,Alt Camp,Tarragona,290,0,Pis,Pare Noel
+1550,Palafrugell,Baix Empordà,Girona,740,1,Casa,Pare Noel
+1551,Vic,Osona,Barcelona,90,1,Pis,Tió de Nadal
+1552,Reus,Baix Camp,Tarragona,145,0,Casa,Tió de Nadal
+1553,Cardedeu,Vallès Oriental,Barcelona,330,0,Pis,Reis Mags
+1554,Ripoll,Ripollès,Girona,185,0,Casa,Reis Mags
+1555,Vic,Osona,Barcelona,175,1,Pis,Tió de Nadal
+1556,Badalona,Barcelonès,Barcelona,170,0,Casa,Reis Mags
+1557,Banyoles,Pla de l'Estany,Girona,140,0,Casa,Reis Mags
+1558,Vilafranca del Penedès,Alt Penedès,Barcelona,325,0,Pis,Reis Mags
+1559,Granollers,Vallès Oriental,Barcelona,270,0,Pis,Reis Mags
+1560,Cornellà de Llobregat,Baix Llobregat,Barcelona,100,1,Casa,Reis Mags
+1561,Sort,Pallars Sobirà,Lleida,275,0,Pis,Pare Noel
+1562,Manlleu,Osona,Barcelona,415,0,Pis,Tió de Nadal
+1563,Figueres,Alt Empordà,Girona,175,0,Pis,Reis Mags
+1564,Blanes,Selva,Girona,115,0,Pis,Pare Noel
+1565,Manresa,Bages,Barcelona,685,0,Pis,Pare Noel
+1566,Vic,Osona,Barcelona,485,0,Pis,Reis Mags
+1567,Santa Coloma de Gramenet,Barcelonès,Barcelona,310,0,Pis,Reis Mags
+1568,Arenys de Mar,Maresme,Barcelona,150,0,Pis,Reis Mags
+1569,Sant Feliu de Guíxols,Baix Empordà,Girona,180,1,Casa,Tió de Nadal
+1570,Cambrils,Baix Camp,Tarragona,155,1,Casa,Reis Mags
+1571,Terrassa,Vallès Occidental,Barcelona,345,0,Casa,Reis Mags
+1572,Barcelona,Barcelonès,Barcelona,150,0,Pis,Reis Mags
+1573,Girona,Gironès,Girona,180,0,Pis,Reis Mags
+1574,Terrassa,Vallès Occidental,Barcelona,105,0,Pis,Tió de Nadal
+1575,Solsona,Solsonès,Lleida,220,0,Pis,Tió de Nadal
+1576,Girona,Gironès,Girona,95,1,Casa,Reis Mags
+1577,Granollers,Vallès Oriental,Barcelona,130,0,Pis,Reis Mags
+1578,Sant Boi de Llobregat,Baix Llobregat,Barcelona,320,0,Pis,Tió de Nadal
+1579,Barcelona,Barcelonès,Barcelona,260,0,Pis,Tió de Nadal
+1580,Badalona,Barcelonès,Barcelona,425,0,Pis,Tió de Nadal
+1581,Blanes,Selva,Girona,445,0,Pis,Reis Mags
+1582,El Vendrell,Baix Penedès,Tarragona,245,0,Pis,Pare Noel
+1583,El Vendrell,Baix Penedès,Tarragona,215,1,Casa,Reis Mags
+1584,Tàrrega,Urgell,Lleida,175,0,Pis,Tió de Nadal
+1585,Sabadell,Vallès Occidental,Barcelona,245,0,Pis,Reis Mags
+1586,Sitges,Garraf,Barcelona,415,0,Pis,Tió de Nadal
+1587,Arenys de Mar,Maresme,Barcelona,75,0,Pis,Reis Mags
+1588,Barcelona,Barcelonès,Barcelona,265,0,Pis,Pare Noel
+1589,Tarragona,Tarragonès,Tarragona,225,0,Pis,Reis Mags
+1590,Blanes,Selva,Girona,310,0,Pis,Reis Mags
+1591,Barcelona,Barcelonès,Barcelona,85,0,Pis,Reis Mags
+1592,Premià de Mar,Maresme,Barcelona,140,1,Pis,Tió de Nadal
+1593,Granollers,Vallès Oriental,Barcelona,205,0,Pis,Reis Mags
+1594,Vic,Osona,Barcelona,200,1,Casa,Reis Mags
+1595,Palafrugell,Baix Empordà,Girona,265,0,Casa,Reis Mags
+1596,L'Hospitalet de Llobregat,Barcelonès,Barcelona,420,0,Pis,Reis Mags
+1597,Barcelona,Barcelonès,Barcelona,400,0,Pis,Pare Noel
+1598,Barcelona,Barcelonès,Barcelona,185,0,Pis,Pare Noel
+1599,Vic,Osona,Barcelona,265,0,Pis,Reis Mags
+1600,Reus,Baix Camp,Tarragona,305,0,Pis,Reis Mags
+1601,Olot,Garrotxa,Girona,265,0,Casa,Tió de Nadal
+1602,Terrassa,Vallès Occidental,Barcelona,85,0,Pis,Reis Mags
+1603,Premià de Mar,Maresme,Barcelona,290,0,Pis,Reis Mags
+1604,Martorell,Baix Llobregat,Barcelona,130,1,Casa,Tió de Nadal
+1605,Premià de Mar,Maresme,Barcelona,145,0,Pis,Tió de Nadal
+1606,Tarragona,Tarragonès,Tarragona,170,0,Pis,Pare Noel
+1607,Tortosa,Baix Ebre,Tarragona,360,0,Pis,Tió de Nadal
+1608,Tarragona,Tarragonès,Tarragona,275,0,Pis,Reis Mags
+1609,Sort,Pallars Sobirà,Lleida,645,0,Pis,Reis Mags
+1610,Igualada,Anoia,Barcelona,295,0,Casa,Reis Mags
+1611,Mataró,Maresme,Barcelona,105,0,Pis,Tió de Nadal
+1612,Sant Feliu de Guíxols,Baix Empordà,Girona,185,0,Pis,Tió de Nadal
+1613,Girona,Gironès,Girona,125,0,Pis,Tió de Nadal
+1614,Arenys de Mar,Maresme,Barcelona,245,0,Pis,Pare Noel
+1615,La Seu d'Urgell,Alt Urgell,Lleida,150,1,Pis,Tió de Nadal
+1616,Figueres,Alt Empordà,Girona,275,0,Casa,Tió de Nadal
+1617,Vic,Osona,Barcelona,140,1,Casa,Reis Mags
+1618,Tortosa,Baix Ebre,Tarragona,170,0,Pis,Reis Mags
+1619,Berga,Berguedà,Barcelona,140,0,Casa,Tió de Nadal
+1620,Barcelona,Barcelonès,Barcelona,155,0,Casa,Reis Mags
+1621,Falset,Priorat,Tarragona,270,0,Pis,Reis Mags
+1622,Barcelona,Barcelonès,Barcelona,200,0,Pis,Reis Mags
+1623,Vilanova i la Geltrú,Garraf,Barcelona,220,0,Pis,Tió de Nadal
+1624,Vilanova i la Geltrú,Garraf,Barcelona,155,0,Pis,Reis Mags
+1625,Badalona,Barcelonès,Barcelona,520,1,Casa,Pare Noel
+1626,Olot,Garrotxa,Girona,320,0,Pis,Reis Mags
+1627,Manlleu,Osona,Barcelona,440,1,Casa,Reis Mags
+1628,Barcelona,Barcelonès,Barcelona,195,0,Pis,Reis Mags
+1629,Olot,Garrotxa,Girona,300,0,Casa,Pare Noel
+1630,Blanes,Selva,Girona,175,0,Casa,Pare Noel
+1631,Santa Coloma de Farners,Selva,Girona,125,1,Casa,Reis Mags
+1632,Balaguer,Noguera,Lleida,200,0,Casa,Reis Mags
+1633,Girona,Gironès,Girona,180,0,Pis,Reis Mags
+1634,Falset,Priorat,Tarragona,290,1,Casa,Reis Mags
+1635,Mataró,Maresme,Barcelona,205,0,Pis,Reis Mags
+1636,L'Hospitalet de Llobregat,Barcelonès,Barcelona,425,0,Pis,Reis Mags
+1637,Lleida,Segrià,Lleida,440,0,Pis,Tió de Nadal
+1638,Montblanc,Conca de Barberà,Tarragona,130,0,Casa,Reis Mags
+1639,Lleida,Segrià,Lleida,120,0,Pis,Reis Mags
+1640,Mataró,Maresme,Barcelona,205,0,Pis,Reis Mags
+1641,Terrassa,Vallès Occidental,Barcelona,375,0,Pis,Pare Noel
+1642,Puigcerdà,Cerdanya,Girona,110,0,Pis,Tió de Nadal
+1643,Vic,Osona,Barcelona,235,1,Casa,Reis Mags
+1644,Sant Feliu de Guíxols,Baix Empordà,Girona,95,0,Pis,Reis Mags
+1645,Ripoll,Ripollès,Girona,195,0,Pis,Reis Mags
+1646,Solsona,Solsonès,Lleida,145,0,Pis,Reis Mags
+1647,Sort,Pallars Sobirà,Lleida,180,0,Pis,Reis Mags
+1648,Girona,Gironès,Girona,380,0,Pis,Pare Noel
+1649,Olot,Garrotxa,Girona,245,1,Pis,Tió de Nadal
+1650,Barcelona,Barcelonès,Barcelona,260,0,Pis,Tió de Nadal
+1651,Vilanova i la Geltrú,Garraf,Barcelona,95,0,Pis,Tió de Nadal
+1652,Tarragona,Tarragonès,Tarragona,180,0,Pis,Reis Mags
+1653,Premià de Mar,Maresme,Barcelona,280,0,Casa,Tió de Nadal
+1654,Vic,Osona,Barcelona,330,1,Pis,Pare Noel
+1655,Tortosa,Baix Ebre,Tarragona,540,0,Pis,Reis Mags
+1656,Reus,Baix Camp,Tarragona,145,0,Pis,Reis Mags
+1657,Mollerussa,Pla d'Urgell,Lleida,620,0,Pis,Reis Mags
+1658,Mollet del Vallès,Vallès Oriental,Barcelona,200,1,Casa,Tió de Nadal
+1659,Mollet del Vallès,Vallès Oriental,Barcelona,535,0,Casa,Reis Mags
+1660,Badalona,Barcelonès,Barcelona,345,0,Pis,Pare Noel
+1661,L'Hospitalet de Llobregat,Barcelonès,Barcelona,350,0,Pis,Pare Noel
+1662,Barcelona,Barcelonès,Barcelona,140,0,Pis,Reis Mags
+1663,Barcelona,Barcelonès,Barcelona,220,0,Pis,Tió de Nadal
+1664,Salt,Gironès,Girona,1025,1,Casa,Tió de Nadal
+1665,Cornellà de Llobregat,Baix Llobregat,Barcelona,215,0,Pis,Tió de Nadal
+1666,Igualada,Anoia,Barcelona,340,0,Casa,Tió de Nadal
+1667,Cambrils,Baix Camp,Tarragona,390,0,Pis,Reis Mags
+1668,Mataró,Maresme,Barcelona,190,0,Casa,Reis Mags
+1669,L'Hospitalet de Llobregat,Barcelonès,Barcelona,255,0,Pis,Tió de Nadal
+1670,Sabadell,Vallès Occidental,Barcelona,325,0,Pis,Reis Mags
+1671,Tremp,Pallars Jussà,Lleida,160,0,Casa,Reis Mags
+1672,Terrassa,Vallès Occidental,Barcelona,280,1,Pis,Reis Mags
+1673,La Seu d'Urgell,Alt Urgell,Lleida,95,0,Pis,Tió de Nadal
+1674,Sabadell,Vallès Occidental,Barcelona,150,0,Pis,Pare Noel
+1675,Sant Boi de Llobregat,Baix Llobregat,Barcelona,225,0,Pis,Pare Noel
+1676,Mollerussa,Pla d'Urgell,Lleida,345,0,Pis,Tió de Nadal
+1677,Mollerussa,Pla d'Urgell,Lleida,505,1,Casa,Tió de Nadal
+1678,Tortosa,Baix Ebre,Tarragona,220,0,Pis,Tió de Nadal
+1679,Manlleu,Osona,Barcelona,240,0,Pis,Reis Mags
+1680,Arenys de Mar,Maresme,Barcelona,140,1,Casa,Reis Mags
+1681,Tarragona,Tarragonès,Tarragona,710,0,Pis,Tió de Nadal
+1682,Barcelona,Barcelonès,Barcelona,290,0,Pis,Reis Mags
+1683,Granollers,Vallès Oriental,Barcelona,185,0,Pis,Reis Mags
+1684,Mataró,Maresme,Barcelona,220,0,Pis,Reis Mags
+1685,Sabadell,Vallès Occidental,Barcelona,280,0,Pis,Tió de Nadal
+1686,Barcelona,Barcelonès,Barcelona,195,0,Pis,Tió de Nadal
+1687,Badalona,Barcelonès,Barcelona,170,0,Pis,Tió de Nadal
+1688,Castelldefels,Baix Llobregat,Barcelona,290,1,Casa,Tió de Nadal
+1689,Santa Coloma de Gramenet,Barcelonès,Barcelona,160,0,Pis,Tió de Nadal
+1690,Reus,Baix Camp,Tarragona,120,0,Pis,Reis Mags
+1691,L'Hospitalet de Llobregat,Barcelonès,Barcelona,280,0,Pis,Reis Mags
+1692,El Vendrell,Baix Penedès,Tarragona,90,1,Casa,Tió de Nadal
+1693,Sitges,Garraf,Barcelona,145,0,Pis,Tió de Nadal
+1694,Sitges,Garraf,Barcelona,300,0,Pis,Reis Mags
+1695,Roses,Alt Empordà,Girona,285,1,Casa,Reis Mags
+1696,Figueres,Alt Empordà,Girona,130,0,Pis,Pare Noel
+1697,Olot,Garrotxa,Girona,110,0,Pis,Reis Mags
+1698,L'Hospitalet de Llobregat,Barcelonès,Barcelona,85,0,Pis,Tió de Nadal
+1699,Les Borges Blanques,Garrigues,Lleida,130,1,Casa,Pare Noel
+1700,Gandesa,Terra Alta,Tarragona,455,0,Pis,Reis Mags
+1701,Granollers,Vallès Oriental,Barcelona,175,1,Casa,Tió de Nadal
+1702,Terrassa,Vallès Occidental,Barcelona,125,0,Casa,Reis Mags
+1703,Santa Coloma de Gramenet,Barcelonès,Barcelona,150,0,Pis,Reis Mags
+1704,Premià de Mar,Maresme,Barcelona,255,1,Casa,Pare Noel
+1705,Girona,Gironès,Girona,270,0,Pis,Tió de Nadal
+1706,Vilanova i la Geltrú,Garraf,Barcelona,270,0,Casa,Reis Mags
+1707,Barcelona,Barcelonès,Barcelona,155,1,Casa,Reis Mags
+1708,Girona,Gironès,Girona,215,0,Pis,Reis Mags
+1709,Mataró,Maresme,Barcelona,100,1,Casa,Reis Mags
+1710,Sabadell,Vallès Occidental,Barcelona,220,1,Casa,Reis Mags
+1711,Tremp,Pallars Jussà,Lleida,85,0,Pis,Pare Noel
+1712,Lleida,Segrià,Lleida,125,0,Pis,Tió de Nadal
+1713,Sabadell,Vallès Occidental,Barcelona,170,0,Pis,Reis Mags
+1714,Sabadell,Vallès Occidental,Barcelona,335,0,Pis,Reis Mags
+1715,Blanes,Selva,Girona,235,0,Pis,Tió de Nadal
+1716,Granollers,Vallès Oriental,Barcelona,75,0,Pis,Reis Mags
+1717,Vic,Osona,Barcelona,120,1,Casa,Reis Mags
+1718,Tàrrega,Urgell,Lleida,350,0,Pis,Reis Mags
+1719,Tortosa,Baix Ebre,Tarragona,225,0,Pis,Reis Mags
+1720,Amposta,Montsià,Tarragona,250,0,Pis,Reis Mags
+1721,Sant Feliu de Guíxols,Baix Empordà,Girona,235,0,Pis,Pare Noel
+1722,Lleida,Segrià,Lleida,215,0,Pis,Pare Noel
+1723,Cambrils,Baix Camp,Tarragona,235,0,Casa,Pare Noel
+1724,Figueres,Alt Empordà,Girona,215,0,Pis,Pare Noel
+1725,Sabadell,Vallès Occidental,Barcelona,170,0,Pis,Reis Mags
+1726,Barcelona,Barcelonès,Barcelona,360,1,Casa,Reis Mags
+1727,L'Hospitalet de Llobregat,Barcelonès,Barcelona,110,0,Pis,Tió de Nadal
+1728,Vilanova i la Geltrú,Garraf,Barcelona,230,0,Pis,Reis Mags
+1729,Barcelona,Barcelonès,Barcelona,265,0,Pis,Pare Noel
+1730,Valls,Alt Camp,Tarragona,550,0,Pis,Reis Mags
+1731,Castelldefels,Baix Llobregat,Barcelona,185,0,Pis,Pare Noel
+1732,Cerdanyola del Vallès,Vallès Occidental,Barcelona,170,0,Casa,Reis Mags
+1733,Barcelona,Barcelonès,Barcelona,210,0,Pis,Tió de Nadal
+1734,Olot,Garrotxa,Girona,290,0,Pis,Reis Mags
+1735,Valls,Alt Camp,Tarragona,385,0,Casa,Reis Mags
+1736,Mollet del Vallès,Vallès Oriental,Barcelona,160,1,Pis,Pare Noel
+1737,Barcelona,Barcelonès,Barcelona,445,0,Pis,Tió de Nadal
+1738,Banyoles,Pla de l'Estany,Girona,165,0,Pis,Reis Mags
+1739,Rubí,Vallès Occidental,Barcelona,160,0,Casa,Reis Mags
+1740,Granollers,Vallès Oriental,Barcelona,125,0,Casa,Reis Mags
+1741,Rubí,Vallès Occidental,Barcelona,245,0,Casa,Tió de Nadal
+1742,Vic,Osona,Barcelona,240,1,Casa,Tió de Nadal
+1743,Sant Cugat del Vallès,Vallès Occidental,Barcelona,155,1,Casa,Pare Noel
+1744,Igualada,Anoia,Barcelona,560,0,Pis,Reis Mags
+1745,Roses,Alt Empordà,Girona,360,1,Casa,Pare Noel
+1746,Salt,Gironès,Girona,410,1,Casa,Tió de Nadal
+1747,Manlleu,Osona,Barcelona,315,0,Pis,Pare Noel
+1748,Rubí,Vallès Occidental,Barcelona,90,0,Casa,Reis Mags
+1749,Sant Boi de Llobregat,Baix Llobregat,Barcelona,260,0,Casa,Reis Mags
+1750,Granollers,Vallès Oriental,Barcelona,290,0,Pis,Reis Mags
+1751,El Vendrell,Baix Penedès,Tarragona,260,0,Casa,Pare Noel
+1752,Terrassa,Vallès Occidental,Barcelona,340,0,Pis,Reis Mags
+1753,Mataró,Maresme,Barcelona,285,1,Casa,Reis Mags
+1754,Girona,Gironès,Girona,290,0,Pis,Tió de Nadal
+1755,Terrassa,Vallès Occidental,Barcelona,330,0,Pis,Tió de Nadal
+1756,Montblanc,Conca de Barberà,Tarragona,290,0,Pis,Reis Mags
+1757,Mollet del Vallès,Vallès Oriental,Barcelona,95,1,Casa,Reis Mags
+1758,Sabadell,Vallès Occidental,Barcelona,210,0,Pis,Tió de Nadal
+1759,Olot,Garrotxa,Girona,315,0,Casa,Reis Mags
+1760,Igualada,Anoia,Barcelona,305,0,Pis,Tió de Nadal
+1761,Tarragona,Tarragonès,Tarragona,145,0,Pis,Tió de Nadal
+1762,Sabadell,Vallès Occidental,Barcelona,275,0,Pis,Reis Mags
+1763,Santa Coloma de Farners,Selva,Girona,300,1,Casa,Reis Mags
+1764,Granollers,Vallès Oriental,Barcelona,100,0,Pis,Reis Mags
+1765,Cerdanyola del Vallès,Vallès Occidental,Barcelona,120,1,Casa,Reis Mags
+1766,Amposta,Montsià,Tarragona,135,1,Casa,Pare Noel
+1767,Cornellà de Llobregat,Baix Llobregat,Barcelona,110,1,Casa,Pare Noel
+1768,Lleida,Segrià,Lleida,250,0,Casa,Reis Mags
+1769,Montblanc,Conca de Barberà,Tarragona,65,0,Pis,Pare Noel
+1770,Cambrils,Baix Camp,Tarragona,135,1,Casa,Reis Mags
+1771,Lleida,Segrià,Lleida,70,0,Pis,Reis Mags
+1772,Girona,Gironès,Girona,185,0,Pis,Tió de Nadal
+1773,Badalona,Barcelonès,Barcelona,180,0,Pis,Pare Noel
+1774,Solsona,Solsonès,Lleida,200,0,Pis,Reis Mags
+1775,Badalona,Barcelonès,Barcelona,295,0,Pis,Tió de Nadal
+1776,Tarragona,Tarragonès,Tarragona,130,0,Pis,Tió de Nadal
+1777,L'Hospitalet de Llobregat,Barcelonès,Barcelona,310,1,Casa,Tió de Nadal
+1778,Cornellà de Llobregat,Baix Llobregat,Barcelona,150,0,Pis,Tió de Nadal
+1779,Palafrugell,Baix Empordà,Girona,295,0,Pis,Pare Noel
+1780,Sant Feliu de Guíxols,Baix Empordà,Girona,105,0,Pis,Reis Mags
+1781,Lleida,Segrià,Lleida,490,0,Pis,Reis Mags
+1782,Barcelona,Barcelonès,Barcelona,105,1,Casa,Tió de Nadal
+1783,Cornellà de Llobregat,Baix Llobregat,Barcelona,120,0,Pis,Reis Mags
+1784,La Seu d'Urgell,Alt Urgell,Lleida,120,0,Pis,Tió de Nadal
+1785,Cornellà de Llobregat,Baix Llobregat,Barcelona,240,0,Pis,Tió de Nadal
+1786,La Seu d'Urgell,Alt Urgell,Lleida,465,0,Pis,Tió de Nadal
+1787,Reus,Baix Camp,Tarragona,85,0,Pis,Tió de Nadal
+1788,Tarragona,Tarragonès,Tarragona,360,0,Pis,Tió de Nadal
+1789,Barcelona,Barcelonès,Barcelona,160,1,Casa,Tió de Nadal
+1790,Manresa,Bages,Barcelona,55,1,Casa,Reis Mags
+1791,Tremp,Pallars Jussà,Lleida,260,0,Pis,Pare Noel
+1792,Sabadell,Vallès Occidental,Barcelona,135,0,Pis,Reis Mags
+1793,Vilanova i la Geltrú,Garraf,Barcelona,410,0,Pis,Tió de Nadal
+1794,Cerdanyola del Vallès,Vallès Occidental,Barcelona,105,0,Pis,Tió de Nadal
+1795,Barcelona,Barcelonès,Barcelona,445,0,Pis,Reis Mags
+1796,Banyoles,Pla de l'Estany,Girona,240,0,Pis,Pare Noel
+1797,L'Hospitalet de Llobregat,Barcelonès,Barcelona,215,1,Pis,Reis Mags
+1798,Mollet del Vallès,Vallès Oriental,Barcelona,225,0,Pis,Apalpador
+1799,L'Hospitalet de Llobregat,Barcelonès,Barcelona,100,0,Pis,Tió de Nadal
+1800,Badalona,Barcelonès,Barcelona,190,0,Pis,Reis Mags

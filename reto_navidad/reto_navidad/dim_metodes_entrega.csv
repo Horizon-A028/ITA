@@ -1,0 +1,8 @@
+﻿id_metode,nom_metode,canal,franja_horaria,requereix_llar_de_foc
+1,Sota la manta del tió,Interior,Vespre,0
+2,Sota l’arbre de Nadal,Interior,Nit,0
+3,Al costat de les sabates,Interior,Matinada,0
+4,Per la llar de foc,Interior,Nit,1
+5,Al balcó o a la terrassa,Exterior,Nit,0
+6,"A mà, en una trobada familiar",Interior,Variable,0
+7,Al costat del pessebre,Interior,Matinada,0

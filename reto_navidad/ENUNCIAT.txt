@@ -1,0 +1,21 @@
+OPERACIÓ NADAL · DATATHON 2026 🎄
+
+Bon dia a tothom!
+
+El departament de logística del Nadal ens ha fet arribar una base de dades molt especial: el registre de les cartes, els desitjos i les entregues de regals de milers d'infants de Catalunya durant la passada campanya nadalenca.
+
+El Tió, els Reis Mags, el Pare Noel i altres repartidors han treballat de valent. Però ens han assegurat que, entre les dades, hi ha més d'una sorpresa. I no tenim gaire clar què ha passat...
+
+Avui us proposem formar equips de 3 o 4 persones i convertir-vos en investigadors de dades. Teniu unes tres hores per explorar la informació, buscar relacions, trobar curiositats i construir una anàlisi o un petit dashboard amb Power BI o Python. Si us ve de gust, també podeu fer servir SQL.
+
+Abans de començar a analitzar, parleu entre vosaltres: què creieu que descobrireu? Penseu alguna hipòtesi que us sembli interessant, encara que sigui una mica esbojarrada. Després, poseu-la a prova amb les dades. Potser resulta que teníeu raó. Potser no. Aquesta és la gràcia!
+
+Us animem a experimentar amb els filtres, les visualitzacions, les agrupacions i les relacions entre taules. Podeu utilitzar la IA per resoldre dubtes o desbloquejar problemes tècnics, però intenteu no delegar-li tota l'exploració: avui ens interessa especialment que jugueu a descobrir què amaguen les dades.
+
+No hi ha una llista de preguntes obligatòries ni una única manera de resoldre el repte. Escolliu allò que més us cridi l'atenció. Busqueu conclusions que ens sorprenguin, que ens facin pensar o, simplement, que ens facin riure.
+
+Al final compartirem alguns dels descobriments dels equips amb una presentació breu i les visualitzacions que us hagin ajudat a arribar-hi.
+
+Això no és un sprint ni un examen. És una excusa per treballar en equip, fer servir les eines que hem après i passar-nos-ho bé amb les dades.
+
+Molt bones festes!
